@@ -1,7 +1,7 @@
 Software Engineering - TSIS #01 - Askarbekova Ingkar
 
 Public HTTPS URL: https://<your-subdomain>   (fill in)
-Final commit identifier: <git commit hash / tag v1.0>   (fill in)
+Final commit identifier: tag v1.0, commit <hash>   (fill in the hash shown by: git rev-parse --short v1.0)
 Repository: https://github.com/iriask-A/<repo-name>   (fill in)
 Vibe coding platform: Claude (Claude Code, Anthropic)
 Test credentials: not applicable (the site has no login)

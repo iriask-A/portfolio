@@ -1,0 +1,19 @@
+%% Use-case view (Mermaid has no native use-case diagram, so a flowchart is used). Render at https://mermaid.live
+flowchart LR
+  V([Visitor])
+  R([Recruiter / teacher])
+  subgraph Site["Personal website"]
+    UC1((Read introduction))
+    UC2((Switch language kk/ru/en))
+    UC3((Browse education & subjects))
+    UC4((View projects & skills))
+    UC5((Read plans, hobbies, achievements))
+    UC6((Contact Ingkar))
+    UC7((Validate form input))
+    UC8((Open GitHub / LinkedIn))
+    UC9((Read privacy statement))
+  end
+  V --> UC1 & UC2 & UC3 & UC4 & UC5 & UC9
+  R --> UC6 & UC8
+  R -. is a .-> V
+  UC6 -. include .-> UC7

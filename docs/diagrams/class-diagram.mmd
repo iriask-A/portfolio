@@ -1,0 +1,50 @@
+%% Class/component diagram of the front-end modules. Render at https://mermaid.live
+classDiagram
+  class IndexHtml {
+    +sections: hero, stats, about, now, education, skills, projects, experience, beyond, plans, contact
+    +data-i18n="key"
+    +data-i18n-attr="attr:key"
+  }
+  class I18N {
+    <<window.I18N>>
+    +en: Map~key,text~
+    +ru: Map~key,text~
+    +kk: Map~key,text~
+  }
+  class Language {
+    -CONFIG.languages = kk, ru, en
+    -CONFIG.storageKey = "site-lang"
+    +detectLanguage() string
+    +t(lang, key) string
+    +applyLanguage(lang)
+    +setLanguage(lang)
+  }
+  class MobileMenu {
+    +toggle()
+    +close()  Esc key
+  }
+  class RevealAnimations {
+    +IntersectionObserver
+    +respects prefers-reduced-motion
+  }
+  class CountUp {
+    +animate data-count numbers
+  }
+  class ContactForm {
+    -EMAIL_RE
+    +validate(name, email, message)
+    +showError(input, key)
+    +submit() mailto link
+  }
+  class StyleCss {
+    +design tokens in :root
+    +responsive breakpoints
+  }
+  IndexHtml ..> StyleCss : link
+  IndexHtml ..> I18N : script
+  IndexHtml ..> Language : script main.js
+  Language --> I18N : reads
+  ContactForm --> Language : t() for errors
+  IndexHtml ..> MobileMenu
+  IndexHtml ..> RevealAnimations
+  IndexHtml ..> CountUp

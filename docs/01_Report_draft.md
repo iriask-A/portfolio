@@ -91,7 +91,7 @@
 ### 2.1 Content inventory
 | Content | kk | ru | en | Source / owner |
 |---|---|---|---|---|
-| All section texts, buttons, form messages, page titles, meta descriptions (153 keys) | ✓ | ✓ | ✓ | Written by me with AI assistance; translations reviewed by me |
+| All section texts, buttons, form messages, page titles, meta descriptions (164 keys) | ✓ | ✓ | ✓ | Written by me with AI assistance; translations reviewed by me |
 | 4 personal photos (`photo-hero`, `photo-mountains`, `photo-park`, `photo-portrait`) | alt text ✓ | ✓ | ✓ | My own photos _(fill in who took them)_; edited only by cropping, exposure, white balance and a light colour grade (no face changes) |
 | Favicon “IA” | – | – | – | Drawn in SVG for this project |
 | Fonts Unbounded, Cormorant Garamond, Nunito | – | – | – | Google Fonts, SIL OFL 1.1 |
@@ -122,55 +122,34 @@
 ## 3. Software design (T3)
 
 ### 3.1 Sitemap
-See `docs/diagrams/sitemap.mmd`. One main page with 10 anchored sections, plus `privacy.html` and `404.html`.
+One main page with anchored sections (hero, stats, about, now, education, skills, projects, experience, beyond, plans, contact), plus `privacy.html` and `404.html`. Source: `docs/diagrams/sitemap.mmd`.
+
+![Sitemap](img/sitemap.png)
 
 ### 3.2 Low-fidelity wireframes
-**Desktop (≥ 821 px)**
-```
-┌───────────────────────── ticker: currently exploring … ─────────────────────────┐
-│ ( IA!   About Education Skills Projects Experience Beyond Contact  [ҚАЗ|РУС|ENG] )│
-│ ┌───────────────────────────────┬───────────────────────────────┐               │
-│ │  kicker                       │   PHOTO          (sticker)    │               │
-│ │  HI, I'M INKAR.               │      (sticker)                │               │
-│ │  [role pill]                  │              (sticker)        │               │
-│ │  lead text                    │                               │               │
-│ │  (See projects) (Say hello)   │                               │               │
-│ └───────────────────────────────┴───────────────────────────────┘               │
-│  01·ABOUT  MY STORY            │ paragraph text                                  │
-│  02·EDUCATION  [KBTU card] [High school card]  [subject][subject][subject]…      │
-│  03·SKILLS (red)  [Languages][Backend][Frontend][Tools]                          │
-│  …projects (3 cards) · experience (timeline) · beyond (3 cards) · plans · contact│
-│  footer: © · Privacy · Back to top                                               │
-└─────────────────────────────────────────────────────────────────────────────────┘
-```
-**Mobile (320–820 px)**
-```
-┌──────────────────────┐
-│ ticker               │
-│ (IA! [ҚАЗ|РУС|ENG] ☰)│
-│ ┌──────────────────┐ │
-│ │ HI, I'M INKAR.   │ │
-│ │ role · lead      │ │
-│ │ (See projects)   │ │
-│ │ (Say hello)      │ │
-│ ├──────────────────┤ │
-│ │ PHOTO + stickers │ │
-│ └──────────────────┘ │
-│ sections stacked,    │
-│ cards in 1 column    │
-│ form full width      │
-└──────────────────────┘
-```
+Grey-box wireframes drawn before styling (source: plain HTML boxes, rendered to PNG).
+
+![Desktop wireframe](img/wireframe-desktop.png)
+
+![Mobile wireframe](img/wireframe-mobile.png)
 
 ### 3.3 UML
-- Sequence diagram (language switching): `docs/diagrams/sequence-language-switch.puml`
-- Component diagram: `docs/diagrams/component-diagram.puml`
-- Use-case diagram (extra): `docs/diagrams/use-case.puml`
+Diagrams are kept as text in the repository (Mermaid `.mmd`, plus PlantUML `.puml` versions of the same models) and rendered to PNG.
 
-_(Render them at plantuml.com and paste the images here.)_
+**Sequence diagram – switching language** (`sequence-language-switch.mmd` / `.puml`)
+
+![Sequence diagram](img/sequence-language-switch.png)
+
+**Class / component diagram** (`class-diagram.mmd`, `component-diagram.puml`)
+
+![Class diagram](img/class-diagram.png)
+
+**Use-case diagram** (`use-case.mmd` / `.puml`)
+
+![Use-case diagram](img/use-case.png)
 
 ### 3.4 Architecture
-- **Type:** static multi-page site (3 HTML files) served by InfinityFree's Apache over HTTPS. No server code.
+- **Type:** static multi-page site (3 HTML files) served by InfinityFree's Apache over HTTPS. No server code; `.htaccess` only configures the web server (HTTPS redirect, security headers, 404 page).
 - **Components:** `index.html` (structure), `css/style.css` (presentation; design tokens in `:root`), `js/i18n.js` (content in 3 languages), `js/main.js` (behaviour: language, menu, reveal animation, form validation).
 - **Navigation:** sticky pill navigation bar with anchor links; on ≤ 1060 px it collapses into a toggle menu (`aria-expanded`, Esc to close). Skip link to main content.
 - **Language switching:** every translatable element carries `data-i18n="key"` (attributes: `data-i18n-attr="alt:key"`). On load, `main.js` picks the language from `?lang=` → `localStorage` → browser language → English, then replaces text, `<title>`, meta description and `<html lang>`. Links between pages carry `?lang=`. English is also in the HTML as a fallback if JavaScript is disabled.
@@ -190,11 +169,11 @@ _(Render them at plantuml.com and paste the images here.)_
 
 ## 4. Implementation (T4)
 - Initial prompt and first usable output: see `03_AI_Evidence`, Exchange 1.
-- Repository: _(GitHub link)_ with meaningful commits, README.md, AGENTS.md, LICENSE.
+- Repository: _(GitHub link)_ with README.md, AGENTS.md, LICENSE, tests and diagrams. Commit history (oldest first): “Add trilingual personal website (kk/ru/en)” → “Add automated Playwright and axe-core tests” → “Add README, AGENTS.md, UML diagrams and report drafts” → “Use correct name spelling” → “Improve Kazakh wording, drop OS/system programming content” → “Redesign in a calm sage and cream style” → “Third design: Hortensia palette, arch photos, sparkles and animations” → “Audit fixes: form bug, security headers, evidence” (tag `v1.0`).
 - Generated-file review: removed an invented quote, removed placeholder links, replaced “Tutor” with the correct “Math tutor” role, removed GPA because the brief forbids grades, no secrets or unused packages (runtime has zero dependencies).
 
 ## 5. Multilingual and accessible experience (T5)
-- 3 complete languages, 153 keys each, verified by test T-01/T-02.
+- 3 complete languages, 164 keys each, verified by test T-01/T-02.
 - `<meta charset="utf-8">`, `<html lang>` updated per language; Kazakh letters (ә ғ қ ң ө ұ ү і) verified in T-06 and on the deployed site _(screenshot)_.
 - Translation review notes: _(fill in: terms you changed, e.g. “ЖИ” for AI in Kazakh)_.
 
@@ -203,27 +182,34 @@ _(Render them at plantuml.com and paste the images here.)_
 ## 6. Testing, security and quality (T6)
 
 ### 6.1 Requirements traceability and results
-| AC | Requirement(s) | Test | Type | Result (local) | Result (deployed) |
+| AC | Requirement(s) | Test | Type | Result (local, 04.12.2026) | Result (deployed) |
 |---|---|---|---|---|---|
-| AC-01 | FR-01 | T-16 manual: hero visible on desktop and phone | Manual | _(fill in)_ | _(fill in)_ |
-| AC-02 | FR-02, FR-03 | T-04 language switch updates text, lang, title, URL | Auto | PASS | _(fill in)_ |
-| AC-02 | FR-03, NFR-07 | T-01 all keys in kk/ru/en; T-02 no placeholders | Auto | T-01 PASS · T-02 FAIL until achievements filled | |
-| AC-03 | FR-03 | T-05 language remembered across pages/reload | Auto | PASS | |
-| AC-02 | NFR-08 | T-06 Kazakh letters + UTF-8 | Auto | PASS | |
-| AC-04 | FR-04, FR-05 | T-17 manual content check of Education | Manual | _(fill in)_ | |
-| AC-05 | FR-06 | T-18 manual content check of Projects | Manual | _(fill in)_ | |
-| AC-06 | FR-09 | T-09 translated validation errors | Auto | PASS | |
-| AC-07 | FR-09, NFR-04 | T-10 mailto, no network request | Auto | PASS | |
-| AC-08 | NFR-01, FR-11 | T-07 no horizontal scroll at 320/390/768/1366 px; T-08 mobile menu | Auto | PASS | |
-| AC-09 | NFR-03 | T-13 alt/h1/noopener; T-14 axe-core | Auto | PASS (after contrast fix) | |
-| AC-10 | FR-10 | T-11 links and assets resolve | Auto | PASS | |
-| – | FR-12 | T-12 404 page | Auto | PASS | |
-| – | NFR-06 | T-15 no console errors | Auto | PASS | |
-| – | NFR-08 | T-19 manual: Chrome, Firefox, Safari/iPhone, Edge | Manual | _(fill in)_ | |
-| – | NFR-05 | T-20 HTTPS padlock, http→https | Manual | – | _(fill in)_ |
-| – | NFR-02 | T-21 user test with another person | Manual | _(fill in)_ | |
+| AC-01 | FR-01 | M-01 hero (name, programme, university) visible above the fold on desktop and phone | Manual | PASS (screenshots `site-desktop-*`, `site-mobile-*`) | _(fill in)_ |
+| AC-02 | FR-02, FR-03 | T-04 language switch updates text, `lang`, title and URL | Auto | PASS | _(fill in)_ |
+| AC-02 | FR-03, NFR-07 | T-01 all keys exist in kk/ru/en; T-02 no placeholders or empty strings | Auto | PASS | _(fill in)_ |
+| AC-03 | FR-03 | T-05 language remembered across pages and reload | Auto | PASS | _(fill in)_ |
+| AC-02 | NFR-08 | T-06 Kazakh letters render, UTF-8 | Auto | PASS | _(fill in)_ |
+| AC-04 | FR-04, FR-05 | M-02 Education shows KBTU, major, School No. 40 and 5 subjects with descriptions | Manual | PASS | _(fill in)_ |
+| AC-05 | FR-06 | M-03 each project names technologies and my role | Manual | PASS | _(fill in)_ |
+| AC-06 | FR-09 | T-09 translated validation errors (and re-translated on switch) | Auto | PASS | _(fill in)_ |
+| AC-06 | FR-09 | T-16 submit click not lost when a blur error appears (DEF-09) | Auto | PASS | _(fill in)_ |
+| AC-07 | FR-09, NFR-04 | T-10 valid form builds `mailto:`; no request sent to a server | Auto | PASS | _(fill in)_ |
+| AC-08 | NFR-01, FR-11 | T-07 no horizontal scroll at 320/390/768/1366 px (all languages); T-08 mobile menu + Esc | Auto | PASS | _(fill in)_ |
+| AC-09 | NFR-03 | T-13 alt text, one h1, `noopener`; T-14 axe-core no serious/critical issues | Auto | PASS | _(fill in)_ |
+| AC-10 | FR-10 | T-11 all links and assets resolve | Auto | PASS | _(fill in)_ |
+| – | FR-12 | T-12 unknown URL → 404 page with link home | Auto | PASS | _(fill in)_ |
+| – | NFR-06 | T-15 no console errors or warnings | Auto | PASS | _(fill in)_ |
+| – | NFR-08 | M-04 Chrome, Firefox, Safari/iPhone, Edge | Manual | Chromium PASS; others _(fill in)_ | _(fill in)_ |
+| – | NFR-05 | M-05 HTTPS padlock; `http://` redirects to `https://`; security headers present | Manual | – | _(fill in)_ |
+| – | NFR-02 | M-06 user test with another person (§6.2) | Manual | _(fill in)_ | |
 
-Automated: `npm test` (15 checks, 18 results incl. 4 viewport sizes). Latest local run: **17/18 passed**; the only failure is T-02, caused by the intentional achievement placeholders.
+Automated: `npm test` runs 16 checks (19 results, T-07 at 4 widths) in headless Chromium with a built-in server; `BASE_URL=https://<subdomain> npm test` runs the same checks against the live site. Latest local run: **19/19 passed**.
+
+![Test run](img/test-run.png)
+
+Evidence of translated validation (Russian):
+
+![Form errors in Russian](img/site-form-errors-ru.png)
 
 ### 6.2 Manual user test
 _(Ask one person to: switch to Kazakh, find your high school, open GitHub, submit the form empty, then valid. Record their name/initials (with permission), what confused them, defects, and fixes.)_
@@ -236,24 +222,39 @@ _(Ask one person to: switch to Kazakh, find your high school, open GitHub, submi
 | DEF-03 | Plans list caused horizontal scroll at 320 px in Russian | T-07 / element scan | `min-width: 0` on grid children |
 | DEF-04 | 6 colour-contrast failures (yellow on red, faded meta text) | T-14 axe-core | Yellow pill with dark text; white headings; removed opacity |
 | DEF-05 | Kazakh text sounded machine-translated (e.g. “ЖИ-ге” instead of “ЖИ-ға”, abbreviated months, calques) | My own translation review | Rewrote hero, about, education, projects, experience and plans text in natural Kazakh |
+| DEF-06 | Content focus: OS / system programming items diluted the backend/AI profile | My review | Removed those subjects, the GCC tool and the OS project card in all 3 languages; replaced the card with “Academic software projects” |
 | DEF-07 | First visual design (bold red/yellow poster style) did not match my taste | My review | Redesigned in a calm sage/cream style with terracotta buttons, wavy section edges, rounded cards and line icons; re-ran all tests |
 | DEF-08 | Second design (calm sage café style) felt too simple | My review | Third design: Hortensia palette, serif + display type, arch photo frames, stats row, sparkles; brought back the first version's animations (ticker, floating stickers, reveals) |
-| DEF-06 | Content focus: OS / system programming items diluted the backend/AI profile | My review | Removed those subjects, the GCC tool and the OS project card in all 3 languages; replaced the card with “Academic software projects” |
+| DEF-09 | On desktop, a short message + click on “Send” showed the blur error, moved the button and swallowed the click (form never validated) | Agentic review (R1), Playwright | Blur validation skipped when focus moves to the submit button; regression test T-16 |
+| DEF-10 | Third design: rose section labels on light mist/beige backgrounds failed contrast (axe) and decorative shapes caused sideways scroll at 320 px | T-14, T-07 | Dark labels on light sections; `overflow-x: clip` on main |
 
 ### 6.4 Security and dependability review
-- **HTTPS:** InfinityFree free SSL _(screenshot)_.
+- **HTTPS:** InfinityFree free SSL _(screenshot)_. `.htaccess` redirects every `http://` request to `https://`.
+- **Security headers (`.htaccess`):** Content-Security-Policy (scripts only from the site itself, no inline scripts), X-Content-Type-Options `nosniff`, Referrer-Policy, X-Frame-Options `SAMEORIGIN`, Permissions-Policy (camera/mic/location off), directory listing off.
 - **Input validation:** form fields validated client-side (required, email pattern, min length, `maxlength`); values are only URL-encoded into a `mailto:` link, never written into the page as HTML (no XSS path). Translations are inserted with `textContent`, not `innerHTML`.
 - **Secrets:** none exist; no API keys; `.gitignore` excludes `node_modules`.
 - **Authentication:** not implemented (out of scope), so no private content is published.
 - **Graceful failure:** without JavaScript the English page still works; storage errors (private mode) are caught; missing translation falls back to English with a console warning; custom 404.
-- **Backup:** source in Git/GitHub + a ZIP of the release _(fill in)_.
+- **Backup:** source in Git/GitHub (tag `v1.0`) + a ZIP of the release (`portfolio-repo.zip`).
+- **Privacy check:** searched the repository for GPA, phone numbers, street address and IDs: none published.
 
 ---
 
 ## 7. Repository, AI workflow and agentic review (T7)
 - AI exchanges: `03_AI_Evidence`.
 - Context engineering: the assignment PDF, my bio, the design reference screenshot, constraints (InfinityFree, no grades) and file map were given to the assistant.
-- Agentic review: _(ask an agent to review the repo against requirements, security, accessibility and maintainability; record ≥ 3 accepted, 1 corrected, 1 rejected suggestion with reasons — template in 03_AI_Evidence)_.
+- Agentic review: Claude Code reviewed the repository with a context-engineered prompt (requirements IDs, constraints, criteria) and ran tests in a real browser. Full table in `docs/agentic-review.md`.
+
+| # | Finding | Decision |
+|---|---|---|
+| R1 | Form submit click lost on desktop (DEF-09) | Accepted – fixed + test T-16 |
+| R2 | No HTTPS redirect / security headers | Accepted – `.htaccess` |
+| R3 | Language buttons lack spoken names | Accepted – `aria-label` |
+| R4 | Hero image priority / async decoding | Accepted |
+| R5 | `hreflang` alternates with relative URLs | Corrected – absolute URLs after deployment |
+| R6 | PHP `mail()` contact form | Rejected – InfinityFree blocks mail; stores visitor data |
+| R7 | “mailto header injection” | Rejected – false positive, values are `encodeURIComponent`-encoded |
+| R8 | Obfuscate email address | Rejected – public contact by choice; hurts accessibility |
 
 ## 8. Deployment and launch (T8)
 | Item | Value |
@@ -261,8 +262,8 @@ _(Ask one person to: switch to Kazakh, find your high school, open GitHub, submi
 | Public URL | _(fill in)_ |
 | Final commit / tag | _(fill in, e.g. `v1.0`)_ |
 | Launch date | _(fill in)_ |
-| Screenshots | desktop kk/ru/en, mobile kk/ru/en _(attach)_ |
+| Screenshots | local: `docs/img/site-desktop-{kk,ru,en}.png`, `site-mobile-{kk,ru,en}.png`; deployed: _(attach your own from the public URL)_ |
 | Hosting limitations | InfinityFree: no outgoing mail, daily hit limits, occasional slow first load, SSL issued per subdomain |
 
 ### Reflection (400–600 words, write in your own words)
-_Suggested points: what your first prompt asked for vs. what launched; what the AI got wrong (invented quote, wrong JUZ40 role, GPA vs. “no grades” rule, Kazakh line breaks, contrast); what you verified yourself (translations, facts, tests, deployed site); remaining limitations (mailto form, English-only SEO, placeholder achievements if any); next improvement (e.g. French version, real project screenshots)._
+_Suggested points: what your first prompt asked for vs. what launched; what the AI got wrong (invented quote, wrong JUZ40 role, GPA vs. “no grades” rule, Kazakh line breaks, contrast); what you verified yourself (translations, facts, tests, deployed site); remaining limitations (mailto form, English-only SEO); next improvement (e.g. French version, real project screenshots)._

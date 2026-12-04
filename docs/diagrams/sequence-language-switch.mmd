@@ -1,0 +1,20 @@
+%% Sequence diagram: visitor switches language (US-02). Render at https://mermaid.live
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant D as index.html (DOM)
+  participant M as main.js
+  participant I as i18n.js (window.I18N)
+  participant L as localStorage
+  V->>B: open https://<subdomain>/?lang=ru
+  B->>D: parse HTML (English fallback text)
+  B->>I: load dictionaries kk / ru / en
+  B->>M: run script
+  M->>M: detectLanguage(): ?lang → localStorage → browser → "en"
+  M->>I: t("ru", key) for every [data-i18n]
+  M->>D: set text, alt, aria-label, title, meta description, html lang="ru"
+  V->>D: click "ҚАЗ"
+  D->>M: click event
+  M->>L: setItem("site-lang", "kk")
+  M->>D: applyLanguage("kk"): text, aria-pressed, links keep ?lang=kk, form errors re-translated
+  M->>B: history.replaceState(?lang=kk)

@@ -22,13 +22,17 @@ portfolio/
 ├── site/                 ← upload the contents of this folder to htdocs/
 │   ├── index.html        main page (English text doubles as no-JS fallback)
 │   ├── privacy.html      privacy statement
-│   ├── 404.html          not-found page (InfinityFree uses it automatically)
+│   ├── 404.html          not-found page
+│   ├── .htaccess         HTTPS redirect, security headers, custom 404 (Apache)
+│   ├── robots.txt        allows search engines
 │   ├── css/style.css     all styles, design tokens at the top
 │   ├── js/i18n.js        ALL site text in kk / ru / en (content)
 │   ├── js/main.js        language switching, menu, animations, form validation
 │   └── img/              own photos (cropped + colour-graded), favicon
-├── tests/run-tests.js    automated Playwright + axe-core checks (T-01…T-15)
-├── docs/                 report draft, diagrams (PlantUML/Mermaid), AI evidence, demo file
+├── tests/run-tests.js    automated Playwright + axe-core checks (T-01…T-16)
+├── docs/                 report, AI evidence, agentic review, demo file
+│   ├── diagrams/         UML + sitemap as text (Mermaid .mmd, PlantUML .puml)
+│   └── img/              rendered diagrams, wireframes, screenshots, test run
 ├── AGENTS.md             instructions for AI coding agents working on this repo
 └── package.json
 ```
@@ -55,7 +59,7 @@ BASE_URL=https://<your-subdomain>.free.nf npm test   # deployed site
 
 1. Create a free account at infinityfree.com and a free subdomain (no paid domain or hosting).
 2. Open the **File Manager** (or connect with FTP, e.g. FileZilla) and go to `htdocs/`.
-3. Delete the default `index2.html`, then upload **the contents of `site/`** (not the folder itself).
+3. Delete the default `index2.html`, then upload **the contents of `site/`** (not the folder itself), including the hidden `.htaccess` file.
 4. In the control panel, enable the free **SSL certificate** for the subdomain and wait until it is active.
 5. Open `https://<your-subdomain>` and check every language, every section, the form and the mobile layout.
 
