@@ -202,7 +202,14 @@
     };
 
     Array.prototype.forEach.call(form.elements, function (el) {
-      if (validators[el.name]) el.addEventListener("blur", function () { if (el.value) check(el); });
+      if (!validators[el.name]) return;
+      el.addEventListener("blur", function (e) {
+        // Skip when focus moves to the submit button: an error appearing here
+        // would push the button down and swallow the click. Submit validates anyway.
+        var next = e.relatedTarget;
+        if (next && next.type === "submit" && next.form === form) return;
+        if (el.value) check(el);
+      });
     });
 
     form.addEventListener("submit", function (e) {

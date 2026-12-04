@@ -62,9 +62,9 @@
         <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
       <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:ui.langLabel">
-        <button type="button" class="lang__btn" data-lang="kk" lang="kk" aria-pressed="false">ҚАЗ</button>
-        <button type="button" class="lang__btn" data-lang="ru" lang="ru" aria-pressed="false">РУС</button>
-        <button type="button" class="lang__btn" data-lang="en" lang="en" aria-pressed="true">ENG</button>
+        <button type="button" class="lang__btn" data-lang="kk" lang="kk" aria-label="Қазақша" aria-pressed="false">ҚАЗ</button>
+        <button type="button" class="lang__btn" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">РУС</button>
+        <button type="button" class="lang__btn" data-lang="en" lang="en" aria-label="English" aria-pressed="true">ENG</button>
       </div>
     </nav>
   </header>
@@ -88,7 +88,7 @@
       </div>
       <div class="hero__media">
         <div class="arch arch--hero">
-          <img src="img/photo-hero.jpg" width="900" height="1097" alt="Portrait of Ingkar Askarbekova" data-i18n-attr="alt:hero.photoAlt">
+          <img src="img/photo-hero.jpg" width="900" height="1097" fetchpriority="high" alt="Portrait of Ingkar Askarbekova" data-i18n-attr="alt:hero.photoAlt">
         </div>
         <ul class="stickers" aria-label="Quick facts" data-i18n-attr="aria-label:hero.factsLabel">
           <li class="sticker sticker--round" data-i18n="hero.s1">Backend lover</li>
@@ -115,7 +115,7 @@
       <div class="wrap about">
         <figure class="about__media reveal">
           <div class="arch arch--tilt">
-            <img src="img/photo-mountains.jpg" width="800" height="1168" loading="lazy" alt="Ingkar looking out at green mountains" data-i18n-attr="alt:about.photoAlt">
+            <img src="img/photo-mountains.jpg" width="800" height="1168" loading="lazy" decoding="async" alt="Ingkar looking out at green mountains" data-i18n-attr="alt:about.photoAlt">
           </div>
           <figcaption class="tape" data-i18n="about.tag">Learning by doing</figcaption>
           <span class="spark spark--a" aria-hidden="true">✦</span>
@@ -231,7 +231,6 @@
             <h3 class="card__title" data-i18n="projects.p1.title">University Lost &amp; Found</h3>
             <p data-i18n="projects.p1.desc">A platform that helps students report, search for and recover lost belongings. I worked on the REST API, frontend integration and JWT authentication.</p>
             <ul class="tags"><li>Django REST Framework</li><li>Angular 17</li><li>TypeScript</li><li>JWT</li></ul>
-            <!-- TODO: add repository link if public -->
           </article>
           <article class="card project reveal">
             <div class="project__thumb project__thumb--b" aria-hidden="true"><svg class="ico ico--xl"><use href="#i-code"/></svg></div>
@@ -292,7 +291,7 @@
         <div class="beyond">
           <figure class="beyond__media reveal">
             <div class="arch">
-              <img src="img/photo-park.jpg" width="800" height="1106" loading="lazy" alt="Ingkar leaning on a railing by a fountain" data-i18n-attr="alt:beyond.photoAlt">
+              <img src="img/photo-park.jpg" width="800" height="1106" loading="lazy" decoding="async" alt="Ingkar leaning on a railing by a fountain" data-i18n-attr="alt:beyond.photoAlt">
             </div>
             <span class="spark spark--d" aria-hidden="true">✦</span>
           </figure>
@@ -317,12 +316,11 @@
             </article>
             <article class="card card--mist reveal">
               <h3 class="card__title"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg> <span data-i18n="beyond.extra.title">Achievements &amp; activities</span></h3>
-              <!-- TODO: replace with Ingkar's real achievements and extracurriculars -->
               <ul class="bullets">
                 <li data-i18n="beyond.extra.e1">Admitted to KBTU's Computer Systems and Software programme</li>
                 <li data-i18n="beyond.extra.e2">Volunteering</li>
-                <li data-i18n="beyond.extra.e3">[Achievement, olympiad or certificate]</li>
-                <li data-i18n="beyond.extra.e4">[Club or student activity]</li>
+                <li data-i18n="beyond.extra.e3">Built and launched this trilingual website for my Software Engineering course</li>
+                <li data-i18n="beyond.extra.e4">Tutoring school students in maths and English</li>
               </ul>
             </article>
           </div>
@@ -352,7 +350,7 @@
       <div class="wrap">
         <div class="contact reveal">
           <div class="contact__info">
-            <img class="contact__avatar" src="img/photo-portrait.jpg" width="600" height="600" loading="lazy" alt="Close-up portrait of Ingkar" data-i18n-attr="alt:contact.photoAlt">
+            <img class="contact__avatar" src="img/photo-portrait.jpg" width="600" height="600" loading="lazy" decoding="async" alt="Close-up portrait of Ingkar" data-i18n-attr="alt:contact.photoAlt">
             <p class="label" data-i18n="contact.label">08 · Contact</p>
             <h2 id="contact-title" class="title" data-i18n="contact.title">Let's connect</h2>
             <p class="contact__lead" data-i18n="contact.lead">Open to internships, study projects and collaborations. The quickest way to reach me is by email or LinkedIn.</p>

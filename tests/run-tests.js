@@ -151,6 +151,16 @@ function assert(cond, msg) { if (!cond) throw new Error(msg); }
     await c.close();
   });
 
+  await test("T-16", "Submit click is not lost when a field error appears on blur (DEF-09)", async () => {
+    const c = await ctx(); const p = await c.newPage();
+    await p.goto(`${BASE}/index.html?lang=en#contact`, { waitUntil: "networkidle" });
+    await p.fill("#f-email", "not-an-email"); await p.fill("#f-msg", "hi");
+    await p.click('#contact-form button[type="submit"]');
+    assert((await p.textContent("#f-name-err")) === I18N.en["form.err.nameRequired"], "submit did not run: name error missing");
+    assert(await p.evaluate(() => document.activeElement.id === "f-name"), "focus not moved to first invalid field");
+    await c.close();
+  });
+
   await test("T-11", "All local links and assets resolve (no 404s)", async () => {
     const c = await ctx(); const p = await c.newPage();
     const bad = []; p.on("response", (r) => { if (r.url().startsWith(BASE) && r.status() >= 400) bad.push(r.url()); });

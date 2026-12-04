@@ -130,8 +130,8 @@ window.I18N = {
     "beyond.extra.title": "Achievements & activities",
     "beyond.extra.e1": "Admitted to KBTU's Computer Systems and Software programme",
     "beyond.extra.e2": "Volunteering",
-    "beyond.extra.e3": "[Achievement, olympiad or certificate]",
-    "beyond.extra.e4": "[Club or student activity]",
+    "beyond.extra.e3": "Built and launched this trilingual website for my Software Engineering course",
+    "beyond.extra.e4": "Tutoring school students in maths and English",
 
     "plans.label": "07 · Next",
     "plans.title": "Where I'm heading",
@@ -311,8 +311,8 @@ window.I18N = {
     "beyond.extra.title": "Достижения и активности",
     "beyond.extra.e1": "Поступила в КБТУ на «Вычислительные системы и программное обеспечение»",
     "beyond.extra.e2": "Волонтёрство",
-    "beyond.extra.e3": "[Достижение, олимпиада или сертификат]",
-    "beyond.extra.e4": "[Клуб или студенческая активность]",
+    "beyond.extra.e3": "Создала и запустила этот трёхъязычный сайт для курса «Программная инженерия»",
+    "beyond.extra.e4": "Репетиторство по математике и английскому для школьников",
 
     "plans.label": "07 · Дальше",
     "plans.title": "Куда я иду",
@@ -492,8 +492,8 @@ window.I18N = {
     "beyond.extra.title": "Жетістіктер мен белсенділік",
     "beyond.extra.e1": "ҚБТУ-дың «Есептеу жүйелері және бағдарламалық қамтамасыз ету» бағытына түстім",
     "beyond.extra.e2": "Волонтерлік",
-    "beyond.extra.e3": "[Жетістік, олимпиада немесе сертификат]",
-    "beyond.extra.e4": "[Клуб немесе студенттік белсенділік]",
+    "beyond.extra.e3": "«Бағдарламалық инженерия» курсы үшін осы үш тілді сайтты жасап, іске қостым",
+    "beyond.extra.e4": "Мектеп оқушыларына математика мен ағылшын тілінен репетиторлық",
 
     "plans.label": "07 · Алда",
     "plans.title": "Қайда бет алып барамын",
