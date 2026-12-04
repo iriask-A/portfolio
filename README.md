@@ -1,0 +1,72 @@
+# Inkar Askarbekova — personal website
+
+A trilingual (Қазақша / Русский / English) personal portfolio built for **Software Engineering – TSIS #01** at Kazakh-British Technical University (KBTU). It is a static site: semantic HTML, one stylesheet, and plain JavaScript, with no framework or build step, so it can be uploaded straight to InfinityFree's `htdocs` folder.
+
+- **Live site:** `https://<your-subdomain>.free.nf` _(fill in after deployment)_
+- **Author:** Inkar Askarbekova · **Course:** Software Engineering, KBTU · **Year:** 2026
+
+## Features
+
+- One-page portfolio: intro, about, education (KBTU + high school + subjects), skills, “currently exploring”, projects, experience, hobbies/achievements, future plans, contact.
+- Full Kazakh, Russian and English versions of every text, label, button, validation message, page title and meta description.
+- Language selector on every page; the choice is kept in the URL (`?lang=kk`) and in `localStorage`.
+- Responsive from 320 px phones to wide desktops; mobile menu with keyboard support (Esc closes).
+- Contact form with client-side validation that opens the visitor's email app (`mailto:`): no server, no stored data.
+- Privacy statement page and a custom 404 page.
+- Scroll-reveal and sticker animations that switch off when the visitor prefers reduced motion.
+
+## Project structure
+
+```
+portfolio/
+├── site/                 ← upload the contents of this folder to htdocs/
+│   ├── index.html        main page (English text doubles as no-JS fallback)
+│   ├── privacy.html      privacy statement
+│   ├── 404.html          not-found page (InfinityFree uses it automatically)
+│   ├── css/style.css     all styles, design tokens at the top
+│   ├── js/i18n.js        ALL site text in kk / ru / en (content)
+│   ├── js/main.js        language switching, menu, animations, form validation
+│   └── img/              portrait, favicon
+├── tests/run-tests.js    automated Playwright + axe-core checks (T-01…T-15)
+├── docs/                 report draft, diagrams (PlantUML/Mermaid), AI evidence, demo file
+├── AGENTS.md             instructions for AI coding agents working on this repo
+└── package.json
+```
+
+Content is separated from presentation: text lives in `js/i18n.js`, layout in `index.html`, styling in `css/style.css`.
+
+## Run locally
+
+```bash
+npm start            # serves ./site at http://localhost:8080
+# or simply open site/index.html in a browser
+```
+
+## Test
+
+```bash
+npm install
+npx playwright install chromium   # first time only
+npm test                          # local site
+BASE_URL=https://<your-subdomain>.free.nf npm test   # deployed site
+```
+
+## Deploy to InfinityFree
+
+1. Create a free account at infinityfree.com and a free subdomain (no paid domain or hosting).
+2. Open the **File Manager** (or connect with FTP, e.g. FileZilla) and go to `htdocs/`.
+3. Delete the default `index2.html`, then upload **the contents of `site/`** (not the folder itself).
+4. In the control panel, enable the free **SSL certificate** for the subdomain and wait until it is active.
+5. Open `https://<your-subdomain>` and check every language, every section, the form and the mobile layout.
+
+## Licenses and credits
+
+| Item | Source | License |
+|---|---|---|
+| Code (HTML/CSS/JS, tests) | written for this project with an AI assistant | MIT (see `LICENSE`) |
+| Text content and photos | Inkar Askarbekova | © Inkar Askarbekova, all rights reserved |
+| Fonts: Unbounded, JetBrains Mono | Google Fonts | SIL Open Font License 1.1 |
+| Portrait placeholder & favicon | drawn in SVG for this project | MIT |
+| Playwright, axe-core (dev only) | npm | Apache-2.0, MPL-2.0 |
+
+Design inspiration: bold poster-style food & drink websites (chunky display type, monospace body, pill buttons). No brand assets were copied.

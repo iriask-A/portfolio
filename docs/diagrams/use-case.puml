@@ -1,0 +1,27 @@
+@startuml use-case
+title Use cases: personal website
+left to right direction
+actor Visitor as V
+actor "Recruiter / teacher" as R
+V <|-- R
+rectangle "Personal website" {
+  (Read introduction) as UC1
+  (Switch language kk/ru/en) as UC2
+  (Browse education & subjects) as UC3
+  (View projects & skills) as UC4
+  (Read plans, hobbies, achievements) as UC5
+  (Contact Inkar) as UC6
+  (Validate form input) as UC7
+  (Open external profile) as UC8
+  (Read privacy statement) as UC9
+}
+V --> UC1
+V --> UC2
+V --> UC3
+V --> UC4
+V --> UC5
+V --> UC9
+R --> UC6
+R --> UC8
+UC6 ..> UC7 : <<include>>
+@enduml

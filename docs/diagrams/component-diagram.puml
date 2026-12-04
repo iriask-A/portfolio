@@ -1,0 +1,42 @@
+@startuml component-diagram
+title Component diagram: static personal website
+skinparam componentStyle rectangle
+
+node "InfinityFree (Apache, HTTPS)" {
+  folder "htdocs/" {
+    [index.html] as IDX
+    [privacy.html] as PRIV
+    [404.html] as NF
+    [css/style.css] as CSS
+    [js/i18n.js] as I18N
+    [js/main.js] as MAIN
+    [img/*.svg|jpg] as IMG
+  }
+}
+cloud "Google Fonts" as GF
+actor Visitor
+[Visitor's email app] as MAIL
+[GitHub / LinkedIn] as EXT
+
+Visitor --> IDX : HTTPS GET
+IDX ..> CSS : <link>
+PRIV ..> CSS
+NF ..> CSS
+IDX ..> I18N : <script>
+IDX ..> MAIN : <script>
+PRIV ..> I18N
+PRIV ..> MAIN
+IDX ..> IMG
+CSS ..> GF : fonts
+MAIN --> I18N : reads window.I18N
+MAIN --> MAIL : mailto: link (contact form)
+IDX --> EXT : external links
+
+note right of MAIN
+  Modules inside main.js:
+  - Language (detect / apply / persist)
+  - Mobile menu
+  - Reveal-on-scroll
+  - Contact form validation
+end note
+@enduml

@@ -1,0 +1,22 @@
+@startuml sequence-language-switch
+title Sequence: visitor switches language (US-02)
+actor Visitor
+participant "Browser" as B
+participant "index.html\n(DOM)" as DOM
+participant "main.js" as JS
+participant "i18n.js\n(window.I18N)" as I18N
+database "localStorage" as LS
+
+Visitor -> B : open https://<subdomain>/?lang=ru
+B -> DOM : parse HTML (English fallback text)
+B -> I18N : load dictionaries kk / ru / en
+B -> JS : run
+JS -> JS : detectLanguage()\nURL ?lang → localStorage → browser → "en"
+JS -> I18N : t("ru", key) for every [data-i18n]
+JS -> DOM : replace text, alt, aria-label,\n<title>, meta description, <html lang="ru">
+Visitor -> DOM : click "ҚАЗ"
+DOM -> JS : click event
+JS -> LS : setItem("site-lang", "kk")
+JS -> DOM : applyLanguage("kk")\n(text, aria-pressed, links keep ?lang=kk,\nvisible form errors re-translated)
+JS -> B : history.replaceState(?lang=kk)
+@enduml
