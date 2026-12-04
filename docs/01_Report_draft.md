@@ -94,7 +94,7 @@
 | All section texts, buttons, form messages, page titles, meta descriptions (153 keys) | ✓ | ✓ | ✓ | Written by me with AI assistance; translations reviewed by me |
 | Portrait photo | – | – | – | _(fill in: my own photo, taken by …)_ ; currently an SVG placeholder drawn for this project |
 | Favicon “IA” | – | – | – | Drawn in SVG for this project |
-| Fonts Unbounded, JetBrains Mono | – | – | – | Google Fonts, SIL OFL 1.1 |
+| Font Nunito | – | – | – | Google Fonts, SIL OFL 1.1 |
 | GitHub / LinkedIn links | – | – | – | My own public profiles |
 | Certificates | – | – | – | _(none published / fill in)_ |
 
@@ -111,7 +111,7 @@
 
 ### 2.3 Privacy and ethical risk assessment
 - **Oversharing:** only data in the “Public” class is published; the school is shown without its street address; the privacy page states what is excluded.
-- **Copyright:** the design is inspired by, not copied from, a commercial soda website; all code and graphics are original; fonts are OFL-licensed; licenses listed in README.
+- **Copyright:** the design is inspired by, not copied from, a café website mock-up (first version: a soda brand site; redesigned after my feedback); all code and graphics are original; fonts are OFL-licensed; licenses listed in README.
 - **False claims:** the AI's first draft invented items (e.g. a generic “quote”, placeholder achievements). I replaced them with facts from my own description or with clearly marked placeholders that the test T-02 blocks from release.
 - **Bias in generated text:** AI text tends to exaggerate (“expert”, “passionate”). I kept a modest tone and removed unverifiable superlatives. Language levels are self-assessed and labelled as such.
 - **Account security:** hosting, GitHub and email accounts use strong unique passwords and 2FA _(confirm)_; no credentials are stored in the repository or in `04_Demo.txt`.
@@ -236,6 +236,7 @@ _(Ask one person to: switch to Kazakh, find your high school, open GitHub, submi
 | DEF-03 | Plans list caused horizontal scroll at 320 px in Russian | T-07 / element scan | `min-width: 0` on grid children |
 | DEF-04 | 6 colour-contrast failures (yellow on red, faded meta text) | T-14 axe-core | Yellow pill with dark text; white headings; removed opacity |
 | DEF-05 | Kazakh text sounded machine-translated (e.g. “ЖИ-ге” instead of “ЖИ-ға”, abbreviated months, calques) | My own translation review | Rewrote hero, about, education, projects, experience and plans text in natural Kazakh |
+| DEF-07 | First visual design (bold red/yellow poster style) did not match my taste | My review | Redesigned in a calm sage/cream style with terracotta buttons, wavy section edges, rounded cards and line icons; re-ran all tests |
 | DEF-06 | Content focus: OS / system programming items diluted the backend/AI profile | My review | Removed those subjects, the GCC tool and the OS project card in all 3 languages; replaced the card with “Academic software projects” |
 
 ### 6.4 Security and dependability review

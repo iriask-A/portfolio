@@ -65,8 +65,8 @@ BASE_URL=https://<your-subdomain>.free.nf npm test   # deployed site
 |---|---|---|
 | Code (HTML/CSS/JS, tests) | written for this project with an AI assistant | MIT (see `LICENSE`) |
 | Text content and photos | Ingkar Askarbekova | © Ingkar Askarbekova, all rights reserved |
-| Fonts: Unbounded, JetBrains Mono | Google Fonts | SIL Open Font License 1.1 |
+| Font: Nunito | Google Fonts | SIL Open Font License 1.1 |
 | Portrait placeholder & favicon | drawn in SVG for this project | MIT |
 | Playwright, axe-core (dev only) | npm | Apache-2.0, MPL-2.0 |
 
-Design inspiration: bold poster-style food & drink websites (chunky display type, monospace body, pill buttons). No brand assets were copied.
+Design inspiration: calm café-style websites (sage and cream palette, terracotta buttons, wavy section edges, rounded cards, line icons). No brand assets were copied; icons are drawn for this project.
