@@ -1,7 +1,7 @@
 # AGENTS.md — instructions for AI coding agents
 
 ## Scope
-Personal website of Inkar Askarbekova for KBTU Software Engineering TSIS #01. Static site only (HTML, CSS, vanilla JS), hosted on InfinityFree. No frameworks, no build step, no backend, no tracking.
+Personal website of Ingkar Askarbekova for KBTU Software Engineering TSIS #01. Static site only (HTML, CSS, vanilla JS), hosted on InfinityFree. No frameworks, no build step, no backend, no tracking.
 
 ## Commands
 - `npm start` — serve `site/` on http://localhost:8080

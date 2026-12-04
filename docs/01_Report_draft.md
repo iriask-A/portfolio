@@ -1,6 +1,6 @@
 # Software Engineering – TSIS #01: Vibe-Coded Personal Website
 
-**Student:** Inkar Askarbekova · **University:** KBTU · **Programme:** Computer Systems and Software
+**Student:** Ingkar Askarbekova · **University:** KBTU · **Programme:** Computer Systems and Software
 **AI platform used:** Claude (Claude Code, Anthropic) · **Public URL:** `https://<subdomain>` _(fill in)_
 **Final commit:** `<hash>` _(fill in)_ · **Launch date:** `<date>` _(fill in)_
 
@@ -55,11 +55,11 @@
 ### 1.5 User stories and acceptance criteria
 | Story | Acceptance criteria (Given / When / Then) |
 |---|---|
-| **US-01** As a teacher, I want to see who Inkar is at a glance so that I can start assessing quickly. | **AC-01** Given I open the home page, when it loads, then I see name, programme and university above the fold on desktop and mobile. |
+| **US-01** As a teacher, I want to see who Ingkar is at a glance so that I can start assessing quickly. | **AC-01** Given I open the home page, when it loads, then I see name, programme and university above the fold on desktop and mobile. |
 | **US-02** As a Kazakh-speaking visitor, I want to switch the site to Kazakh so that I can read it in my language. | **AC-02** Given any page, when I click ҚАЗ, then all visible text, the page title and `<html lang>` change to Kazakh. **AC-03** Given I chose a language, when I open another page or reload, then the same language is shown. |
 | **US-03** As a teacher, I want to see education and subjects so that I can verify the required content. | **AC-04** Given the Education section, when I read it, then KBTU, the major, the previous high school and at least 5 subjects with descriptions are listed. |
 | **US-04** As a recruiter, I want to see projects and skills so that I can judge technical fit. | **AC-05** Given the Projects section, when I read it, then each project names its technologies and my role. |
-| **US-05** As a recruiter, I want to contact Inkar without the site storing my data. | **AC-06** Given the contact form, when I submit invalid input, then translated error messages explain what to fix. **AC-07** Given valid input, when I submit, then my email app opens with the message and no data is sent to a server. |
+| **US-05** As a recruiter, I want to contact Ingkar without the site storing my data. | **AC-06** Given the contact form, when I submit invalid input, then translated error messages explain what to fix. **AC-07** Given valid input, when I submit, then my email app opens with the message and no data is sent to a server. |
 | **US-06** As a mobile visitor, I want the site to work on my phone. | **AC-08** Given a 320–390 px screen, when I browse, then there is no horizontal scroll and the menu opens/closes with a toggle (and Esc). |
 | **US-07** As a visitor using a keyboard or screen reader, I want accessible navigation. | **AC-09** Given the site, when tested with axe-core, then there are no serious/critical issues; images have alt text; each page has one h1. |
 | **US-08** As a privacy-conscious visitor, I want to know what the site collects. | **AC-10** Given any page, when I follow “Privacy statement”, then I can read what is and isn't stored, in my language. |

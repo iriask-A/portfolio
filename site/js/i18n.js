@@ -4,8 +4,8 @@
  * To add a language: copy the `en` block, translate every value, and add a button with data-lang. */
 window.I18N = {
   en: {
-    "meta.title": "Inkar Askarbekova — CS student & aspiring software engineer",
-    "meta.description": "Personal website of Inkar Askarbekova, a Computer Systems and Software student at KBTU in Almaty: education, projects, skills, teaching and plans.",
+    "meta.title": "Ingkar Askarbekova — CS student & aspiring software engineer",
+    "meta.description": "Personal website of Ingkar Askarbekova, a Computer Systems and Software student at KBTU in Almaty: education, projects, skills, teaching and plans.",
     "ui.skip": "Skip to content",
     "ui.menu": "Menu",
     "ui.navLabel": "Main",
@@ -21,12 +21,12 @@ window.I18N = {
     "nav.contact": "Contact",
 
     "hero.kicker": "Almaty · KBTU · Class of 2028",
-    "hero.title": "Hi, I'm Inkar.",
+    "hero.title": "Hi, I'm Ingkar.",
     "hero.role": "Computer Systems & Software student · Aspiring software engineer",
     "hero.lead": "I study at Kazakh-British Technical University, teach, and learn languages. I like turning real problems into working code, especially on the backend.",
     "hero.cta1": "See my projects",
     "hero.cta2": "Say hello",
-    "hero.photoAlt": "Portrait of Inkar Askarbekova",
+    "hero.photoAlt": "Portrait of Ingkar Askarbekova",
     "hero.factsLabel": "Quick facts",
     "hero.s1": "Backend lover",
     "hero.s2": "AI curious",
@@ -34,7 +34,7 @@ window.I18N = {
 
     "about.label": "01 · About",
     "about.title": "My story",
-    "about.p1": "I'm Inkar Askarbekova, a Computer Systems and Software student at KBTU, based in Almaty, Kazakhstan. I'm drawn to software engineering, backend development and artificial intelligence: building practical things that solve real problems.",
+    "about.p1": "I'm Ingkar Askarbekova, a Computer Systems and Software student at KBTU, based in Almaty, Kazakhstan. I'm drawn to software engineering, backend development and artificial intelligence: building practical things that solve real problems.",
     "about.p2": "Outside of code, I've worked as a tutor, in customer service and sales, and as a volunteer. Those roles taught me to explain clearly, listen carefully and adapt quickly, skills I now bring to every team project.",
     "about.p3": "I enjoy exploring new fields, learning new technologies and challenging myself. I'm always open to opportunities and collaborations that help me grow.",
 
@@ -152,7 +152,7 @@ window.I18N = {
     "footer.privacy": "Privacy statement",
     "footer.top": "Back to top ↑",
 
-    "privacy.metaTitle": "Privacy statement — Inkar Askarbekova",
+    "privacy.metaTitle": "Privacy statement — Ingkar Askarbekova",
     "privacy.metaDesc": "What this personal website does and does not collect about visitors.",
     "privacy.back": "← Back to home",
     "privacy.label": "Privacy",
@@ -167,7 +167,7 @@ window.I18N = {
     "privacy.h5": "What I publish about myself",
     "privacy.p5": "I share only information I'm comfortable making public. I do not publish my home address, phone number, grades, identity numbers or documents.",
 
-    "e404.metaTitle": "Page not found — Inkar Askarbekova",
+    "e404.metaTitle": "Page not found — Ingkar Askarbekova",
     "e404.title": "This page got lost.",
     "e404.text": "The page you're looking for doesn't exist or was moved.",
     "e404.back": "Go to the home page"
@@ -344,8 +344,8 @@ window.I18N = {
   },
 
   kk: {
-    "meta.title": "Инкар Аскарбекова — IT студенті және болашақ бағдарламалық инженер",
-    "meta.description": "Алматыдағы ҚБТУ-дың «Есептеу жүйелері және бағдарламалық қамтамасыз ету» бағытының студенті Инкар Аскарбекованың жеке сайты: білімі, жобалары, дағдылары, оқытушылық тәжірибесі және жоспарлары.",
+    "meta.title": "Іңкәр Асқарбекова — IT студенті және болашақ бағдарламалық инженер",
+    "meta.description": "Алматыдағы ҚБТУ-дың «Есептеу жүйелері және бағдарламалық қамтамасыз ету» бағытының студенті Іңкәр Асқарбекованың жеке сайты: білімі, жобалары, дағдылары, оқытушылық тәжірибесі және жоспарлары.",
     "ui.skip": "Негізгі мазмұнға өту",
     "ui.menu": "Мәзір",
     "ui.navLabel": "Негізгі мәзір",
@@ -361,12 +361,12 @@ window.I18N = {
     "nav.contact": "Байланыс",
 
     "hero.kicker": "Алматы · ҚБТУ · 2028 түлегі",
-    "hero.title": "Сәлем, мен Инкармын.",
+    "hero.title": "Сәлем, мен Іңкәрмін.",
     "hero.role": "IT бағытының студенті · Болашақ бағдарламалық инженер",
     "hero.lead": "Қазақстан-Британ техникалық университетінде оқимын, сабақ беремін және тілдер үйренемін. Нақты мәселелерді жұмыс істейтін кодқа айналдырғанды ұнатамын, әсіресе бэкендте.",
     "hero.cta1": "Жобаларымды көру",
     "hero.cta2": "Хат жазу",
-    "hero.photoAlt": "Инкар Аскарбекованың портреті",
+    "hero.photoAlt": "Іңкәр Асқарбекованың портреті",
     "hero.factsLabel": "Қысқаша мен туралы",
     "hero.s1": "Бэкендті жақсы көремін",
     "hero.s2": "ЖИ-ге қызығамын",
@@ -374,7 +374,7 @@ window.I18N = {
 
     "about.label": "01 · Мен туралы",
     "about.title": "Менің тарихым",
-    "about.p1": "Мен Инкар Аскарбекова, ҚБТУ-дың «Есептеу жүйелері және бағдарламалық қамтамасыз ету» бағытының студентімін, Алматыда тұрамын. Мені бағдарламалық инженерия, бэкенд әзірлеу және жасанды интеллект қызықтырады: нақты мәселелерді шешетін практикалық шешімдер жасау.",
+    "about.p1": "Мен Іңкәр Асқарбекова, ҚБТУ-дың «Есептеу жүйелері және бағдарламалық қамтамасыз ету» бағытының студентімін, Алматыда тұрамын. Мені бағдарламалық инженерия, бэкенд әзірлеу және жасанды интеллект қызықтырады: нақты мәселелерді шешетін практикалық шешімдер жасау.",
     "about.p2": "Бағдарламалаудан бөлек, репетитор, клиенттерге қызмет көрсету және сату саласында, сондай-ақ волонтер болып жұмыс істедім. Бұл тәжірибе маған түсінікті түсіндіруді, мұқият тыңдауды және тез бейімделуді үйретті, енді бұл дағдыларды әр командалық жобада қолданамын.",
     "about.p3": "Жаңа салаларды ашқанды, жаңа технологияларды меңгергенді және өзіме сын қойғанды ұнатамын. Өсуіме көмектесетін мүмкіндіктер мен ынтымақтастыққа әрқашан ашықпын.",
 
@@ -492,7 +492,7 @@ window.I18N = {
     "footer.privacy": "Құпиялылық саясаты",
     "footer.top": "Жоғарыға ↑",
 
-    "privacy.metaTitle": "Құпиялылық саясаты — Инкар Аскарбекова",
+    "privacy.metaTitle": "Құпиялылық саясаты — Іңкәр Асқарбекова",
     "privacy.metaDesc": "Бұл жеке сайт келушілер туралы қандай деректерді жинайды және жинамайды.",
     "privacy.back": "← Басты бетке",
     "privacy.label": "Құпиялылық",
@@ -507,7 +507,7 @@ window.I18N = {
     "privacy.h5": "Өзім туралы не жариялаймын",
     "privacy.p5": "Мен тек бөлісуге дайын ақпаратты жариялаймын. Үй мекенжайымды, телефон нөмірімді, бағаларымды, жеке сәйкестендіру нөмірлерімді және құжаттарымды жарияламаймын.",
 
-    "e404.metaTitle": "Бет табылмады — Инкар Аскарбекова",
+    "e404.metaTitle": "Бет табылмады — Іңкәр Асқарбекова",
     "e404.title": "Бұл бет адасып кетті.",
     "e404.text": "Сіз іздеген бет жоқ немесе басқа жерге көшірілген.",
     "e404.back": "Басты бетке өту"

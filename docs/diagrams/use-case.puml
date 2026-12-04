@@ -10,7 +10,7 @@ rectangle "Personal website" {
   (Browse education & subjects) as UC3
   (View projects & skills) as UC4
   (Read plans, hobbies, achievements) as UC5
-  (Contact Inkar) as UC6
+  (Contact Ingkar) as UC6
   (Validate form input) as UC7
   (Open external profile) as UC8
   (Read privacy statement) as UC9

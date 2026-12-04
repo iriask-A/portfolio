@@ -1,9 +1,9 @@
-# Inkar Askarbekova — personal website
+# Ingkar Askarbekova — personal website
 
 A trilingual (Қазақша / Русский / English) personal portfolio built for **Software Engineering – TSIS #01** at Kazakh-British Technical University (KBTU). It is a static site: semantic HTML, one stylesheet, and plain JavaScript, with no framework or build step, so it can be uploaded straight to InfinityFree's `htdocs` folder.
 
 - **Live site:** `https://<your-subdomain>.free.nf` _(fill in after deployment)_
-- **Author:** Inkar Askarbekova · **Course:** Software Engineering, KBTU · **Year:** 2026
+- **Author:** Ingkar Askarbekova · **Course:** Software Engineering, KBTU · **Year:** 2026
 
 ## Features
 
@@ -64,7 +64,7 @@ BASE_URL=https://<your-subdomain>.free.nf npm test   # deployed site
 | Item | Source | License |
 |---|---|---|
 | Code (HTML/CSS/JS, tests) | written for this project with an AI assistant | MIT (see `LICENSE`) |
-| Text content and photos | Inkar Askarbekova | © Inkar Askarbekova, all rights reserved |
+| Text content and photos | Ingkar Askarbekova | © Ingkar Askarbekova, all rights reserved |
 | Fonts: Unbounded, JetBrains Mono | Google Fonts | SIL Open Font License 1.1 |
 | Portrait placeholder & favicon | drawn in SVG for this project | MIT |
 | Playwright, axe-core (dev only) | npm | Apache-2.0, MPL-2.0 |

@@ -1,4 +1,4 @@
-Software Engineering - TSIS #01 - Askarbekova Inkar
+Software Engineering - TSIS #01 - Askarbekova Ingkar
 
 Public HTTPS URL: https://<your-subdomain>   (fill in)
 Final commit identifier: <git commit hash / tag v1.0>   (fill in)
