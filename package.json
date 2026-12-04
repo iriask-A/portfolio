@@ -1,0 +1,15 @@
+{
+  "name": "inkar-personal-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trilingual (kk/ru/en) personal website for Software Engineering TSIS #01 at KBTU.",
+  "scripts": {
+    "start": "npx --yes http-server site -p 8080 -c-1",
+    "test": "node tests/run-tests.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "playwright": "1.48.2"
+  },
+  "license": "MIT"
+}
