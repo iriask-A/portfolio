@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Inkar Askarbekova — CS student &amp; aspiring software engineer</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Personal website of Inkar Askarbekova, a Computer Systems and Software student at KBTU in Almaty: education, projects, skills, teaching and plans.">
+  <meta name="theme-color" content="#C7352A">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="?lang=en">
+  <link rel="alternate" hreflang="ru" href="?lang=ru">
+  <link rel="alternate" hreflang="kk" href="?lang=kk">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Unbounded:wght@600;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span data-i18n="ticker.text">Currently exploring ✦ Generative AI ✦ Backend with Spring Boot ✦ Go ✦ French A1 ✦</span>
+      <span data-i18n="ticker.text">Currently exploring ✦ Generative AI ✦ Backend with Spring Boot ✦ Go ✦ French A1 ✦</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main" data-i18n-attr="aria-label:ui.navLabel">
+      <a class="nav__logo" href="#top" aria-label="Inkar Askarbekova, home">IA<span>!</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="visually-hidden" data-i18n="ui.menu">Menu</span>
+        <span class="nav__burger" aria-hidden="true"></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#beyond" data-i18n="nav.beyond">Beyond code</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:ui.langLabel">
+        <button type="button" class="lang__btn" data-lang="kk" lang="kk" aria-pressed="false">ҚАЗ</button>
+        <button type="button" class="lang__btn" data-lang="ru" lang="ru" aria-pressed="false">РУС</button>
+        <button type="button" class="lang__btn" data-lang="en" lang="en" aria-pressed="true">ENG</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="kicker" data-i18n="hero.kicker">Almaty · KBTU · Class of 2028</p>
+        <h1 id="hero-title" class="display" data-i18n="hero.title">Hi, I'm Inkar.</h1>
+        <p class="hero__role" data-i18n="hero.role">Computer Systems &amp; Software student · Aspiring software engineer</p>
+        <p class="hero__lead" data-i18n="hero.lead">I study at Kazakh-British Technical University, teach, and learn languages. I like turning real problems into working code, especially on the backend.</p>
+        <div class="hero__cta">
+          <a class="btn btn--light" href="#projects" data-i18n="hero.cta1">See my projects</a>
+          <a class="btn btn--outline" href="#contact" data-i18n="hero.cta2">Say hello</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <!-- TODO: replace img/portrait.svg with Inkar's own photo (img/portrait.jpg) -->
+        <img class="hero__photo" src="img/portrait.svg" width="640" height="760"
+             alt="Portrait of Inkar Askarbekova" data-i18n-attr="alt:hero.photoAlt">
+        <ul class="stickers" aria-label="Quick facts" data-i18n-attr="aria-label:hero.factsLabel">
+          <li class="sticker sticker--round" data-i18n="hero.s1">Backend lover</li>
+          <li class="sticker sticker--tilt" data-i18n="hero.s2">AI curious</li>
+          <li class="sticker sticker--square">ҚАЗ · РУС · ENG</li>
+          <li class="sticker sticker--pill" data-i18n="hero.s4">Tutor</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section--cream" id="about" aria-labelledby="about-title">
+      <div class="wrap grid-2">
+        <div>
+          <p class="label" data-i18n="about.label">01 · About</p>
+          <h2 id="about-title" class="display display--md" data-i18n="about.title">My story</h2>
+        </div>
+        <div class="prose reveal">
+          <p data-i18n="about.p1">I'm Inkar Askarbekova, a Computer Systems and Software student at KBTU, based in Almaty, Kazakhstan. I'm drawn to software engineering, backend development and artificial intelligence: building practical things that solve real problems.</p>
+          <p data-i18n="about.p2">Outside of code, I've worked as a tutor, in customer service and sales, and as a volunteer. Those roles taught me to explain clearly, listen carefully and adapt quickly, skills I now bring to every team project.</p>
+          <p data-i18n="about.p3">I enjoy exploring new fields, learning new technologies and challenging myself. I'm always open to opportunities and collaborations that help me grow.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <p class="label" data-i18n="edu.label">02 · Education</p>
+        <h2 id="edu-title" class="display display--md" data-i18n="edu.title">Where I learn</h2>
+
+        <div class="cards cards--2">
+          <article class="card card--red reveal">
+            <p class="card__meta" data-i18n="edu.kbtu.years">2024 – 2028 (expected)</p>
+            <h3 class="card__title" data-i18n="edu.kbtu.name">Kazakh-British Technical University (KBTU)</h3>
+            <p class="card__sub" data-i18n="edu.kbtu.degree">Bachelor's degree · Computer Systems and Software</p>
+            <p data-i18n="edu.kbtu.desc">My major covers how software and computer systems work together, from programming and algorithms down to operating systems and hardware.</p>
+          </article>
+          <article class="card card--yellow reveal">
+            <p class="card__meta" data-i18n="edu.school.years">Graduated 2024</p>
+                        <h3 class="card__title" data-i18n="edu.school.name">Secondary School No. 40</h3>
+            <p class="card__sub" data-i18n="edu.school.city">Boraldai, Almaty Region</p>
+            <p data-i18n="edu.school.desc">Where I built my foundation in mathematics and languages, and first got curious about programming.</p>
+          </article>
+        </div>
+
+        <h3 class="subhead" data-i18n="edu.subjectsTitle">Subjects I've completed or am taking</h3>
+        <ul class="subjects">
+          <li class="subject reveal"><strong data-i18n="edu.sub1.t">Programming</strong><span data-i18n="edu.sub1.d">Core programming and problem solving in Python, C/C++ and Java.</span></li>
+          <li class="subject reveal"><strong data-i18n="edu.sub2.t">Operating Systems</strong><span data-i18n="edu.sub2.d">Processes, threads, scheduling, memory and file systems.</span></li>
+          <li class="subject reveal"><strong data-i18n="edu.sub3.t">System Programming</strong><span data-i18n="edu.sub3.d">Low-level C: system calls, processes and building with GCC.</span></li>
+          <li class="subject reveal"><strong data-i18n="edu.sub4.t">Computer Architecture</strong><span data-i18n="edu.sub4.d">How processors, memory and instructions work under the hood.</span></li>
+          <li class="subject reveal"><strong data-i18n="edu.sub5.t">Mathematics</strong><span data-i18n="edu.sub5.d">The mathematical foundation of computer science and logical reasoning.</span></li>
+          <li class="subject reveal"><strong data-i18n="edu.sub6.t">Enterprise Architecture</strong><span data-i18n="edu.sub6.d">How organisations align business processes, data and IT systems.</span></li>
+          <li class="subject reveal"><strong data-i18n="edu.sub7.t">Software Engineering</strong><span data-i18n="edu.sub7.d">Requirements, design, testing and delivery. This website is one of its projects.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--red" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <p class="label label--light" data-i18n="skills.label">03 · Skills</p>
+        <h2 id="skills-title" class="display display--md" data-i18n="skills.title">My toolkit</h2>
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g1">Languages</h3>
+            <ul class="chips"><li>Java</li><li>Python</li><li>C / C++</li><li>JavaScript</li><li>TypeScript</li><li>Go</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g2">Backend</h3>
+            <ul class="chips"><li>Spring Boot</li><li>Django</li><li>Django REST Framework</li><li>REST APIs</li><li>JWT</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g3">Frontend</h3>
+            <ul class="chips"><li>Angular 17</li><li>React</li><li>HTML</li><li>CSS</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g4">Tools</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>WebStorm</li><li>GCC</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOW -->
+    <section class="section section--yellow now" aria-labelledby="now-title">
+      <div class="wrap grid-2">
+        <div>
+          <p class="label" data-i18n="now.label">Right now</p>
+          <h2 id="now-title" class="display display--md" data-i18n="now.title">Currently exploring</h2>
+        </div>
+        <ul class="now__list">
+          <li class="reveal"><span class="now__dot" aria-hidden="true"></span><span data-i18n="now.i1">Generative AI and how GANs learn to create images.</span></li>
+          <li class="reveal"><span class="now__dot" aria-hidden="true"></span><span data-i18n="now.i2">Backend engineering with Spring Boot and Django REST Framework.</span></li>
+          <li class="reveal"><span class="now__dot" aria-hidden="true"></span><span data-i18n="now.i3">Go, for its simplicity and concurrency model.</span></li>
+          <li class="reveal"><span class="now__dot" aria-hidden="true"></span><span data-i18n="now.i4">French, from zero: currently at A1.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <p class="label" data-i18n="projects.label">04 · Projects</p>
+        <h2 id="projects-title" class="display display--md" data-i18n="projects.title">Things I've built</h2>
+        <div class="cards cards--3">
+          <article class="card project reveal">
+            <p class="card__meta" data-i18n="projects.p1.meta">Team project</p>
+            <h3 class="card__title" data-i18n="projects.p1.title">University Lost &amp; Found</h3>
+            <p data-i18n="projects.p1.desc">A platform that helps students report, search for and recover lost belongings. I worked on the REST API, frontend integration and JWT authentication.</p>
+            <ul class="tags"><li>Django REST Framework</li><li>Angular 17</li><li>TypeScript</li><li>JWT</li></ul>
+            <!-- TODO: add repository link if public -->
+          </article>
+          <article class="card project reveal">
+            <p class="card__meta" data-i18n="projects.p2.meta">Coursework</p>
+            <h3 class="card__title" data-i18n="projects.p2.title">Operating systems &amp; system programming</h3>
+            <p data-i18n="projects.p2.desc">Academic programs exploring system-level operations and how software interacts with hardware.</p>
+            <ul class="tags"><li>C</li><li>C++</li><li>GCC</li></ul>
+          </article>
+          <article class="card project reveal">
+            <p class="card__meta" data-i18n="projects.p3.meta">This site</p>
+            <h3 class="card__title" data-i18n="projects.p3.title">Trilingual personal website</h3>
+            <p data-i18n="projects.p3.desc">The site you're reading: built with an AI coding assistant from written requirements, in Kazakh, Russian and English, with no frameworks.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>i18n</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--cream" id="experience" aria-labelledby="exp-title">
+      <div class="wrap grid-2">
+        <div>
+          <p class="label" data-i18n="exp.label">05 · Experience</p>
+          <h2 id="exp-title" class="display display--md" data-i18n="exp.title">My journey</h2>
+          <blockquote class="quote reveal">
+            <p data-i18n="exp.quote">“My teaching approach: practical communication, interactive learning and helping students feel confident to speak.”</p>
+          </blockquote>
+        </div>
+        <ol class="timeline">
+          <li class="reveal">
+            <p class="timeline__date" data-i18n="exp.j1.date">Sep – Oct 2025</p>
+            <h3 data-i18n="exp.j1.title">Math tutor · JUZ40</h3>
+            <p data-i18n="exp.j1.desc">Taught mathematics, supported students in their learning, explained complex concepts in an understandable way and grew my communication and teaching skills.</p>
+          </li>
+          <li class="reveal">
+            <p class="timeline__date" data-i18n="exp.j2.date">Teaching</p>
+            <h3 data-i18n="exp.j2.title">English tutoring</h3>
+            <p data-i18n="exp.j2.desc">Teaching students of different ages and levels with a focus on real communication, speaking confidence and interactive materials I design myself.</p>
+          </li>
+          <li class="reveal">
+            <p class="timeline__date" data-i18n="exp.j3.date">Other roles</p>
+            <h3 data-i18n="exp.j3.title">Customer service, sales &amp; volunteering</h3>
+            <p data-i18n="exp.j3.desc">Working with people taught me to listen, adapt and solve problems on the spot.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- BEYOND -->
+    <section class="section" id="beyond" aria-labelledby="beyond-title">
+      <div class="wrap">
+        <p class="label" data-i18n="beyond.label">06 · Beyond code</p>
+        <h2 id="beyond-title" class="display display--md" data-i18n="beyond.title">A little more about me</h2>
+        <div class="cards cards--3">
+          <article class="card reveal">
+            <h3 class="card__title" data-i18n="beyond.lang.title">Languages</h3>
+            <ul class="langs">
+              <li><span data-i18n="beyond.lang.kk">Kazakh</span><span class="level" data-i18n="beyond.lvl.fluent">Fluent</span><span class="bar"><span style="--w:100%"></span></span></li>
+              <li><span data-i18n="beyond.lang.ru">Russian</span><span class="level" data-i18n="beyond.lvl.fluent">Fluent</span><span class="bar"><span style="--w:100%"></span></span></li>
+              <li><span data-i18n="beyond.lang.en">English</span><span class="level">B2</span><span class="bar"><span style="--w:72%"></span></span></li>
+              <li><span data-i18n="beyond.lang.fr">French</span><span class="level">A1</span><span class="bar"><span style="--w:18%"></span></span></li>
+            </ul>
+          </article>
+          <article class="card card--yellow reveal">
+            <h3 class="card__title" data-i18n="beyond.hobbies.title">Hobbies</h3>
+            <ul class="bullets">
+              <li data-i18n="beyond.hobbies.h1">Reading books and personal development</li>
+              <li data-i18n="beyond.hobbies.h2">Learning languages and other cultures</li>
+              <li data-i18n="beyond.hobbies.h3">Maths and logic puzzles</li>
+              <li data-i18n="beyond.hobbies.h4">Designing creative learning activities</li>
+            </ul>
+          </article>
+          <article class="card card--red reveal">
+            <h3 class="card__title" data-i18n="beyond.extra.title">Achievements &amp; activities</h3>
+            <!-- TODO: replace with Inkar's real achievements and extracurriculars -->
+            <ul class="bullets">
+              <li data-i18n="beyond.extra.e1">Admitted to KBTU's Computer Systems and Software programme</li>
+              <li data-i18n="beyond.extra.e2">Volunteering</li>
+              <li data-i18n="beyond.extra.e3">[Achievement, olympiad or certificate]</li>
+              <li data-i18n="beyond.extra.e4">[Club or student activity]</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section class="section section--ink" id="plans" aria-labelledby="plans-title">
+      <div class="wrap grid-2">
+        <div>
+          <p class="label label--light" data-i18n="plans.label">07 · Next</p>
+          <h2 id="plans-title" class="display display--md" data-i18n="plans.title">Where I'm heading</h2>
+        </div>
+        <ol class="plans">
+          <li class="reveal"><strong data-i18n="plans.p1.t">Grow as an engineer</strong><span data-i18n="plans.p1.d">Deepen my computer science foundations and build real backend projects for my portfolio.</span></li>
+          <li class="reveal"><strong data-i18n="plans.p2.t">Go deeper into AI</strong><span data-i18n="plans.p2.d">Explore artificial intelligence and generative models through courses and hands-on experiments.</span></li>
+          <li class="reveal"><strong data-i18n="plans.p3.t">Go international</strong><span data-i18n="plans.p3.d">Reach an advanced level of English and gain international study or work experience.</span></li>
+          <li class="reveal"><strong data-i18n="plans.p4.t">Keep teaching</strong><span data-i18n="plans.p4.d">Keep helping others learn while I keep learning myself.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--red" id="contact" aria-labelledby="contact-title">
+      <div class="wrap grid-2">
+        <div>
+          <p class="label label--light" data-i18n="contact.label">08 · Contact</p>
+          <h2 id="contact-title" class="display display--md" data-i18n="contact.title">Let's connect</h2>
+          <p class="contact__lead" data-i18n="contact.lead">Open to internships, study projects and collaborations. The quickest way to reach me is by email or LinkedIn.</p>
+          <ul class="links">
+            <li><a class="btn btn--light" href="mailto:askarbekovainkar77@gmail.com" data-email>Email</a></li>
+            <li><a class="btn btn--outline" href="https://github.com/iriask-A" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a class="btn btn--outline" href="https://www.linkedin.com/in/ingkar-askarbekova-b86794360" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="form.name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="form.email">Your email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-msg" data-i18n="form.message">Message</label>
+            <textarea id="f-msg" name="message" rows="5" maxlength="2000" required aria-describedby="f-msg-err"></textarea>
+            <p class="field__error" id="f-msg-err" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--light" type="submit" data-i18n="form.submit">Write to me</button>
+          <p class="form__note" data-i18n="form.note">This opens your email app with the message ready. Nothing is stored on this site.</p>
+          <p class="form__status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© 2026 Inkar Askarbekova</p>
+      <p><a href="privacy.html" data-i18n="footer.privacy" data-keep-lang>Privacy statement</a></p>
+      <p><a href="#top" data-i18n="footer.top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
