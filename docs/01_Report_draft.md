@@ -235,6 +235,8 @@ _(Ask one person to: switch to Kazakh, find your high school, open GitHub, submi
 | DEF-02 | Russian “Политика конфиденциальности” and Kazakh “Байланысайық” overflowed narrow columns | Overflow script, 320–1920 px | Smaller headings in two-column layouts; equal columns |
 | DEF-03 | Plans list caused horizontal scroll at 320 px in Russian | T-07 / element scan | `min-width: 0` on grid children |
 | DEF-04 | 6 colour-contrast failures (yellow on red, faded meta text) | T-14 axe-core | Yellow pill with dark text; white headings; removed opacity |
+| DEF-05 | Kazakh text sounded machine-translated (e.g. “ЖИ-ге” instead of “ЖИ-ға”, abbreviated months, calques) | My own translation review | Rewrote hero, about, education, projects, experience and plans text in natural Kazakh |
+| DEF-06 | Content focus: OS / system programming items diluted the backend/AI profile | My review | Removed those subjects, the GCC tool and the OS project card in all 3 languages; replaced the card with “Academic software projects” |
 
 ### 6.4 Security and dependability review
 - **HTTPS:** InfinityFree free SSL _(screenshot)_.
