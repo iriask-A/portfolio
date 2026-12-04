@@ -143,6 +143,28 @@
     reveals.forEach(function (el) { io.observe(el); });
   }
 
+  /* ---------- Count-up numbers ---------- */
+
+  var counters = document.querySelectorAll("[data-count]");
+  if (counters.length && "IntersectionObserver" in window && !reduced) {
+    var countIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target, end = parseInt(el.getAttribute("data-count"), 10);
+        var start = end > 100 ? end - 30 : 0, t0 = null;
+        var step = function (ts) {
+          if (!t0) t0 = ts;
+          var p = Math.min((ts - t0) / 1200, 1), eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = String(Math.round(start + (end - start) * eased));
+          if (p < 1) window.requestAnimationFrame(step);
+        };
+        window.requestAnimationFrame(step);
+        countIO.unobserve(el);
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function (el) { countIO.observe(el); });
+  }
+
   /* ---------- Contact form ---------- */
 
   var form = document.getElementById("contact-form");

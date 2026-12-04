@@ -92,9 +92,9 @@
 | Content | kk | ru | en | Source / owner |
 |---|---|---|---|---|
 | All section texts, buttons, form messages, page titles, meta descriptions (153 keys) | ✓ | ✓ | ✓ | Written by me with AI assistance; translations reviewed by me |
-| Portrait photo | – | – | – | _(fill in: my own photo, taken by …)_ ; currently an SVG placeholder drawn for this project |
+| 4 personal photos (`photo-hero`, `photo-mountains`, `photo-park`, `photo-portrait`) | alt text ✓ | ✓ | ✓ | My own photos _(fill in who took them)_; edited only by cropping, exposure, white balance and a light colour grade (no face changes) |
 | Favicon “IA” | – | – | – | Drawn in SVG for this project |
-| Font Nunito | – | – | – | Google Fonts, SIL OFL 1.1 |
+| Fonts Unbounded, Cormorant Garamond, Nunito | – | – | – | Google Fonts, SIL OFL 1.1 |
 | GitHub / LinkedIn links | – | – | – | My own public profiles |
 | Certificates | – | – | – | _(none published / fill in)_ |
 
@@ -237,6 +237,7 @@ _(Ask one person to: switch to Kazakh, find your high school, open GitHub, submi
 | DEF-04 | 6 colour-contrast failures (yellow on red, faded meta text) | T-14 axe-core | Yellow pill with dark text; white headings; removed opacity |
 | DEF-05 | Kazakh text sounded machine-translated (e.g. “ЖИ-ге” instead of “ЖИ-ға”, abbreviated months, calques) | My own translation review | Rewrote hero, about, education, projects, experience and plans text in natural Kazakh |
 | DEF-07 | First visual design (bold red/yellow poster style) did not match my taste | My review | Redesigned in a calm sage/cream style with terracotta buttons, wavy section edges, rounded cards and line icons; re-ran all tests |
+| DEF-08 | Second design (calm sage café style) felt too simple | My review | Third design: Hortensia palette, serif + display type, arch photo frames, stats row, sparkles; brought back the first version's animations (ticker, floating stickers, reveals) |
 | DEF-06 | Content focus: OS / system programming items diluted the backend/AI profile | My review | Removed those subjects, the GCC tool and the OS project card in all 3 languages; replaced the card with “Academic software projects” |
 
 ### 6.4 Security and dependability review

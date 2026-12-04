@@ -26,7 +26,7 @@ portfolio/
 │   ├── css/style.css     all styles, design tokens at the top
 │   ├── js/i18n.js        ALL site text in kk / ru / en (content)
 │   ├── js/main.js        language switching, menu, animations, form validation
-│   └── img/              portrait, favicon
+│   └── img/              own photos (cropped + colour-graded), favicon
 ├── tests/run-tests.js    automated Playwright + axe-core checks (T-01…T-15)
 ├── docs/                 report draft, diagrams (PlantUML/Mermaid), AI evidence, demo file
 ├── AGENTS.md             instructions for AI coding agents working on this repo
@@ -65,8 +65,9 @@ BASE_URL=https://<your-subdomain>.free.nf npm test   # deployed site
 |---|---|---|
 | Code (HTML/CSS/JS, tests) | written for this project with an AI assistant | MIT (see `LICENSE`) |
 | Text content and photos | Ingkar Askarbekova | © Ingkar Askarbekova, all rights reserved |
-| Font: Nunito | Google Fonts | SIL Open Font License 1.1 |
+| Fonts: Unbounded, Cormorant Garamond, Nunito | Google Fonts | SIL Open Font License 1.1 |
+| Photos `img/photo-*.jpg` | Ingkar Askarbekova (own photos; lightly cropped and colour-graded) | © Ingkar Askarbekova |
 | Portrait placeholder & favicon | drawn in SVG for this project | MIT |
 | Playwright, axe-core (dev only) | npm | Apache-2.0, MPL-2.0 |
 
-Design inspiration: calm café-style websites (sage and cream palette, terracotta buttons, wavy section edges, rounded cards, line icons). No brand assets were copied; icons are drawn for this project.
+Design inspiration: the "Hortensia" colour palette (rose, blue-grey, beige, mulberry, dark taupe), dreamy studio portfolios (serif titles, arch photo frames, sparkles) and UGC portfolios (big headlines, stat row, playful layered photos). No brand assets were copied; icons and graphics are drawn for this project.
