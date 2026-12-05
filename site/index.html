@@ -355,7 +355,8 @@
             <h2 id="contact-title" class="title" data-i18n="contact.title">Let's connect</h2>
             <p class="contact__lead" data-i18n="contact.lead">Open to internships, study projects and collaborations. The quickest way to reach me is by email or LinkedIn.</p>
             <ul class="links">
-              <li><a href="mailto:askarbekovainkar77@gmail.com" data-email><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>Email</a></li>
+              <li class="links__mail"><a href="mailto:askarbekovainkar77@gmail.com" data-email><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+                <span class="mailalt"><a class="mailalt__btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=askarbekovainkar77@gmail.com" target="_blank" rel="noopener noreferrer" data-gmail data-i18n="contact.gmail">Gmail</a><button class="mailalt__btn" type="button" data-copy-email data-i18n="contact.copy">Copy address</button></span></li>
               <li><a href="https://github.com/iriask-A" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg>GitHub</a></li>
               <li><a href="https://www.linkedin.com/in/ingkar-askarbekova-b86794360" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>LinkedIn</a></li>
               <li class="links__plain"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="contact.city">Almaty, Kazakhstan</span></li>
@@ -380,6 +381,10 @@
             <button class="btn btn--plum" type="submit" data-i18n="form.submit">Write to me</button>
             <p class="form__note" data-i18n="form.note">This opens your email app with the message ready. Nothing is stored on this site.</p>
             <p class="form__status" id="form-status" role="status"></p>
+            <div class="form__fallback" id="form-fallback" hidden>
+              <p data-i18n="form.fallback">No email app opened? Send the same message through Gmail or copy my address:</p>
+              <span class="mailalt"><a class="mailalt__btn" id="form-gmail" href="https://mail.google.com/mail/" target="_blank" rel="noopener noreferrer" data-i18n="contact.gmailSend">Send via Gmail</a><button class="mailalt__btn" type="button" data-copy-email data-i18n="contact.copy">Copy address</button></span>
+            </div>
           </form>
         </div>
       </div>

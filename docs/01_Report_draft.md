@@ -83,8 +83,8 @@
 - Checkpoint #01 – Requirements: scope, public/private classification, FR/NFR, user stories and backlog written before coding (GPA removed because of the “no grades” rule).
 - Checkpoint #02 – Design: sitemap, wireframes, UML, architecture and the kk/ru/en plan; three visual iterations (DEF-07, DEF-08).
 - Checkpoint #03 – Prototype: local version with the full repository structure and risk list; preview shared for review.
-- Checkpoint #04 – Quality: traceability table, 19/19 automated tests, defects DEF-01…10, agentic review (4 accepted, 1 corrected, 3 rejected).
-- Checkpoint #05 – Launch: public HTTPS URL, deployed checks, user test, release tag `v1.0` and reflection.
+- Checkpoint #04 – Quality: traceability table, 20/20 automated tests, defects DEF-01…10, agentic review (4 accepted, 1 corrected, 3 rejected).
+- Checkpoint #05 – Launch: public HTTPS URL, deployed checks, user test, release tags `v1.0` (first launch) and `v1.1` (mail fallback from the user test) and reflection.
 
 ---
 
@@ -171,7 +171,7 @@ Diagrams are kept as text in the repository (Mermaid `.mmd`, plus PlantUML `.pum
 
 ## 4. Implementation (T4)
 - Initial prompt and first usable output: see `03_AI_Evidence`, Exchange 1.
-- Repository: _(GitHub link)_ with README.md, AGENTS.md, LICENSE, tests and diagrams. Commit history (oldest first): “Add trilingual personal website (kk/ru/en)” → “Add automated Playwright and axe-core tests” → “Add README, AGENTS.md, UML diagrams and report drafts” → “Use correct name spelling” → “Improve Kazakh wording, drop OS/system programming content” → “Redesign in a calm sage and cream style” → “Third design: Hortensia palette, arch photos, sparkles and animations” → “Audit fixes: form bug, security headers, evidence” (tag `v1.0`).
+- Repository: _(GitHub link)_ with README.md, AGENTS.md, LICENSE, tests and diagrams. Commit history (oldest first): “Add trilingual personal website (kk/ru/en)” → “Add automated Playwright and axe-core tests” → “Add README, AGENTS.md, UML diagrams and report drafts” → “Use correct name spelling” → “Improve Kazakh wording, drop OS/system programming content” → “Redesign in a calm sage and cream style” → “Third design: Hortensia palette, arch photos, sparkles and animations” → “Audit fixes: form bug, security headers, evidence” (tag `v1.1`).
 - Generated-file review: removed an invented quote, removed placeholder links, replaced “Tutor” with the correct “Math tutor” role, removed GPA because the brief forbids grades, no secrets or unused packages (runtime has zero dependencies).
 
 ## 5. Multilingual and accessible experience (T5)
@@ -195,6 +195,7 @@ Diagrams are kept as text in the repository (Mermaid `.mmd`, plus PlantUML `.pum
 | AC-05 | FR-06 | M-03 each project names technologies and my role | Manual | PASS | PASS (Chrome) |
 | AC-06 | FR-09 | T-09 translated validation errors (and re-translated on switch) | Auto | PASS | PASS (Chrome: Kazakh error shown) |
 | AC-06 | FR-09 | T-16 submit click not lost when a blur error appears (DEF-09) | Auto | PASS | PASS (same files as local) |
+| AC-07 | FR-09 | T-17 Gmail / copy fallback when no mail app opens (DEF-11) | Auto | PASS | PASS (after redeploy) |
 | AC-07 | FR-09, NFR-04 | T-10 valid form builds `mailto:`; no request sent to a server | Auto | PASS | PASS (iPhone Mail opened) |
 | AC-08 | NFR-01, FR-11 | T-07 no horizontal scroll at 320/390/768/1366 px (all languages); T-08 mobile menu + Esc | Auto | PASS | PASS at 1470 px (Chrome) and iPhone; other widths same files as local |
 | AC-09 | NFR-03 | T-13 alt text, one h1, `noopener`; T-14 axe-core no serious/critical issues | Auto | PASS | PASS (Chrome: 1 h1, all images have alt) |
@@ -205,7 +206,7 @@ Diagrams are kept as text in the repository (Mermaid `.mmd`, plus PlantUML `.pum
 | – | NFR-05 | M-05 HTTPS padlock; `http://` redirects to `https://`; security headers present | Manual | – | PASS (redirect + headers) |
 | – | NFR-02 | M-06 user test with another person (§6.2) | Manual | – | PASS (all tasks done without help) |
 
-Automated: `npm test` runs 16 checks (19 results, T-07 at 4 widths) in headless Chromium with a built-in server; `BASE_URL=https://ingkar-askarbekova.free.nf npm test` runs the same checks against the live site. Latest local run: **19/19 passed**.
+Automated: `npm test` runs 17 checks (20 results, T-07 at 4 widths) in headless Chromium with a built-in server; `BASE_URL=https://ingkar-askarbekova.free.nf npm test` runs the same checks against the live site. Latest local run: **20/20 passed**.
 
 ![Test run](img/test-run.png)
 
@@ -222,9 +223,12 @@ Evidence of translated validation (Russian):
 |---|---|
 | Tester | D. (a friend, not involved in building the site), 06.12.2026, on the public URL |
 | Tasks | Switch to Kazakh, find my high school, open GitHub, submit the form empty, then with valid data |
-| Result | All tasks completed without help. Feedback: “It is cool.” No confusing steps reported. |
+| Result | All tasks completed. Feedback: “It is cool.” |
+| Problem found | On her laptop, clicking the Email link / sending the form opened Yandex Browser instead of a mail app, because the laptop has no mail app set for `mailto:` links. She could not send the message. |
 | Own check on iPhone | The contact form opened the phone's Mail app with a Kazakh subject (screenshot above) |
-| Defects / fixes | None new from this test |
+| Defects / fixes | DEF-11: added “Open in Gmail” and “Copy address” buttons next to Email, and after sending the form a box with “Send via Gmail” (pre-filled subject and message) and “Copy address”, in all 3 languages. New test T-17; redeployed. |
+
+![Mail fallback after sending the form (ru)](img/site-mail-fallback-d.png)
 
 ### 6.3 Defects found and corrected
 | ID | Defect | Found by | Fix |
@@ -239,6 +243,7 @@ Evidence of translated validation (Russian):
 | DEF-08 | Second design (calm sage café style) felt too simple | My review | Third design: Hortensia palette, serif + display type, arch photo frames, stats row, sparkles; brought back the first version's animations (ticker, floating stickers, reveals) |
 | DEF-09 | On desktop, a short message + click on “Send” showed the blur error, moved the button and swallowed the click (form never validated) | Agentic review (R1), Playwright | Blur validation skipped when focus moves to the submit button; regression test T-16 |
 | DEF-10 | Third design: rose section labels on light mist/beige backgrounds failed contrast (axe) and decorative shapes caused sideways scroll at 320 px | T-14, T-07 | Dark labels on light sections; `overflow-x: clip` on main |
+| DEF-11 | On a laptop without a mail app, the `mailto:` link opened a browser (Yandex) instead of an email; the visitor could not write to me | User test (§6.2) | Gmail compose link with the message pre-filled + copy-address button; test T-17 |
 
 ### 6.4 Security and dependability review
 - **HTTPS:** InfinityFree free SSL _(screenshot)_. `.htaccess` redirects every `http://` request to `https://`.
@@ -247,7 +252,7 @@ Evidence of translated validation (Russian):
 - **Secrets:** none exist; no API keys; `.gitignore` excludes `node_modules`.
 - **Authentication:** not implemented (out of scope), so no private content is published.
 - **Graceful failure:** without JavaScript the English page still works; storage errors (private mode) are caught; missing translation falls back to English with a console warning; custom 404.
-- **Backup:** source in Git/GitHub (tag `v1.0`) + a ZIP of the release (`portfolio-repo.zip`).
+- **Backup:** source in Git/GitHub (tag `v1.1`) + a ZIP of the release (`portfolio-repo.zip`).
 - **Privacy check:** searched the repository for GPA, phone numbers, street address and IDs: none published.
 
 ---
@@ -295,7 +300,7 @@ The website that launched at https://ingkar-askarbekova.free.nf is quite differe
 
 The AI made several mistakes that I had to catch. It used the spelling “Inkar” from my informal bio instead of my official name, Ingkar / Іңкәр. Its first Kazakh text sounded machine-translated, for example “ЖИ-ге” instead of “ЖИ-ға” and shortened month names, so I reviewed the Kazakh version and asked for natural wording. It also invented placeholder achievements that I replaced with true ones. At the same time, it sometimes correctly refused my input: a review I pasted suggested the wrong programme name, and the AI kept the real one, Computer Systems and Software.
 
-I verified the work in several ways. I read all three language versions, compared every fact with my real experience, and checked that no grades, phone number or home address were published. The automated tests (19 checks with Playwright and axe-core) found real defects: Kazakh headings breaking on phones, horizontal scrolling at 320 px, colour contrast problems, and a bug where the Send button did nothing on a laptop. After deployment I checked the public site myself, including the contact form on my iPhone, and my friend tested it as a new visitor.
+I verified the work in several ways. I read all three language versions, compared every fact with my real experience, and checked that no grades, phone number or home address were published. The automated tests (20 checks with Playwright and axe-core) found real defects: Kazakh headings breaking on phones, horizontal scrolling at 320 px, colour contrast problems, and a bug where the Send button did nothing on a laptop. After deployment I checked the public site myself, including the contact form on my iPhone, and my friend tested it as a new visitor. Her test found a real problem: on her laptop the Email button opened a browser instead of a mail app, so I added Gmail and copy-address options.
 
 The project still has limitations. The contact form opens the visitor's email app instead of sending messages, because free InfinityFree hosting does not allow outgoing mail. Search engines mostly see the English text, because Kazakh and Russian are switched with JavaScript. Free hosting can also be slow on the first load.
 

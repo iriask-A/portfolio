@@ -7,7 +7,7 @@ Vibe coding platform: Claude (Claude Code, Anthropic)
 Test credentials: not applicable (the site has no login)
 
 Known limitations:
-- The contact form opens the visitor's own email app (mailto:); it does not send messages by itself, because InfinityFree free hosting does not allow outgoing mail.
+- The contact form opens the visitor's own email app (mailto:); it does not send messages by itself, because InfinityFree free hosting does not allow outgoing mail. If no email app is set up (e.g. a laptop opens a browser instead), the site offers "Send via Gmail" and "Copy address".
 - Search engines mainly see the English text in the HTML; Kazakh and Russian are applied by JavaScript.
 - Without JavaScript only the English version is shown.
 - InfinityFree free hosting can be slow on the first load and has daily usage limits.

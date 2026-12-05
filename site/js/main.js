@@ -104,6 +104,35 @@
     a.setAttribute("href", "mailto:" + CONFIG.email);
   });
 
+  // Laptops without a mail app may send mailto: links to a browser or search
+  // engine, so offer Gmail compose and a copy button as alternatives.
+  function gmailUrl(subject, body) {
+    var url = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(CONFIG.email);
+    if (subject) url += "&su=" + encodeURIComponent(subject);
+    if (body) url += "&body=" + encodeURIComponent(body);
+    return url;
+  }
+  document.querySelectorAll("a[data-gmail]").forEach(function (a) { a.href = gmailUrl(); });
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy") ? resolve() : reject(); } catch (e) { reject(e); }
+      document.body.removeChild(ta);
+    });
+  }
+  document.querySelectorAll("[data-copy-email]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      copyText(CONFIG.email).then(function () {
+        btn.textContent = t(currentLang, "contact.copied");
+        setTimeout(function () { btn.textContent = t(currentLang, "contact.copy"); }, 2000);
+      }, function () { btn.textContent = CONFIG.email; });
+    });
+  });
+
   /* ---------- Mobile menu ---------- */
 
   var toggle = document.querySelector(".nav__toggle");
@@ -224,8 +253,13 @@
 
       var body = form.elements.message.value.trim() +
         "\n\n— " + form.elements.name.value.trim() + " <" + form.elements.email.value.trim() + ">";
+      var subject = t(currentLang, "form.subject");
+      var gmail = document.getElementById("form-gmail");
+      if (gmail) gmail.href = gmailUrl(subject, body);
+      var fallback = document.getElementById("form-fallback");
+      if (fallback) fallback.hidden = false;
       window.location.href = "mailto:" + CONFIG.email +
-        "?subject=" + encodeURIComponent(t(currentLang, "form.subject")) +
+        "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(body);
       status.textContent = t(currentLang, "form.ok");
     });

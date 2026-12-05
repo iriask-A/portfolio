@@ -559,3 +559,11 @@ figure { margin: 0; }
 main { overflow-x: clip; }
 .nav__logo { display: inline-flex; align-items: center; }
 .section--mist .label, .section--beige .label, .card--beige .card__meta, .card--mist .card__meta { color: var(--night); }
+
+/* Fallback when no mail app handles mailto: (e.g. laptop opens a browser search) */
+.links__mail { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.mailalt { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+.mailalt__btn { font: inherit; font-size: 0.85rem; font-weight: 800; padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--mure); background: #fff; color: var(--night); cursor: pointer; text-decoration: none; }
+.mailalt__btn:hover, .mailalt__btn:focus-visible { background: var(--mure); color: #fff; }
+.form__fallback { margin-top: 12px; padding: 12px 14px; border-radius: 16px; background: var(--paper); font-size: 0.9rem; }
+.form__fallback p { margin: 0 0 8px; }

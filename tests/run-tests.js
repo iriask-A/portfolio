@@ -161,6 +161,20 @@ function assert(cond, msg) { if (!cond) throw new Error(msg); }
     await c.close();
   });
 
+  await test("T-17", "Without a mail app the visitor can use Gmail or copy the address (DEF-11)", async () => {
+    const c = await ctx(); const p = await c.newPage();
+    await p.goto(`${BASE}/index.html?lang=kk`, { waitUntil: "networkidle" });
+    assert(/mail\.google\.com\/mail\/\?view=cm/.test(await p.getAttribute("a[data-gmail]", "href")), "no Gmail link in contacts");
+    assert(await p.isHidden("#form-fallback"), "fallback visible before sending");
+    await p.fill("#f-name", "Test"); await p.fill("#f-email", "test@example.com"); await p.fill("#f-msg", "Hello, this is a test message.");
+    await p.click('#contact-form button[type="submit"]');
+    assert(await p.isVisible("#form-fallback"), "fallback not shown after sending");
+    const href = await p.getAttribute("#form-gmail", "href");
+    assert(href.includes("su=") && href.includes(encodeURIComponent("Hello, this is a test")), "Gmail link not prefilled");
+    assert((await p.textContent("#form-fallback button")) === I18N.kk["contact.copy"], "copy button not translated");
+    await c.close();
+  });
+
   await test("T-11", "All local links and assets resolve (no 404s)", async () => {
     const c = await ctx(); const p = await c.newPage();
     const bad = []; p.on("response", (r) => { if (r.url().startsWith(BASE) && r.status() >= 400) bad.push(r.url()); });
