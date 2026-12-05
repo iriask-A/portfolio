@@ -1,8 +1,8 @@
 # Software Engineering – TSIS #01: Vibe-Coded Personal Website
 
 **Student:** Ingkar Askarbekova · **University:** KBTU · **Programme:** Computer Systems and Software
-**AI platform used:** Claude (Claude Code, Anthropic) · **Public URL:** `https://<subdomain>` _(fill in)_
-**Final commit:** `<hash>` _(fill in)_ · **Launch date:** `<date>` _(fill in)_
+**AI platform used:** Claude (Claude Code, Anthropic) · **Public URL:** [https://ingkar-askarbekova.free.nf](https://ingkar-askarbekova.free.nf)
+**Final commit:** `<hash>` _(fill in)_ · **Launch date:** 06.12.2026
 
 > Draft prepared with the AI assistant. Every statement, requirement and test result below must be reviewed by me before submission. Items marked _(fill in)_ need my own evidence.
 
@@ -184,8 +184,8 @@ Diagrams are kept as text in the repository (Mermaid `.mmd`, plus PlantUML `.pum
 ### 6.1 Requirements traceability and results
 | AC | Requirement(s) | Test | Type | Result (local, 04.12.2026) | Result (deployed) |
 |---|---|---|---|---|---|
-| AC-01 | FR-01 | M-01 hero (name, programme, university) visible above the fold on desktop and phone | Manual | PASS (screenshots `site-desktop-*`, `site-mobile-*`) | _(fill in)_ |
-| AC-02 | FR-02, FR-03 | T-04 language switch updates text, `lang`, title and URL | Auto | PASS | _(fill in)_ |
+| AC-01 | FR-01 | M-01 hero (name, programme, university) visible above the fold on desktop and phone | Manual | PASS (screenshots `site-desktop-*`, `site-mobile-*`) | PASS (desktop screenshots) |
+| AC-02 | FR-02, FR-03 | T-04 language switch updates text, `lang`, title and URL | Auto | PASS | PASS (Chrome) |
 | AC-02 | FR-03, NFR-07 | T-01 all keys exist in kk/ru/en; T-02 no placeholders or empty strings | Auto | PASS | _(fill in)_ |
 | AC-03 | FR-03 | T-05 language remembered across pages and reload | Auto | PASS | _(fill in)_ |
 | AC-02 | NFR-08 | T-06 Kazakh letters render, UTF-8 | Auto | PASS | _(fill in)_ |
@@ -196,14 +196,14 @@ Diagrams are kept as text in the repository (Mermaid `.mmd`, plus PlantUML `.pum
 | AC-07 | FR-09, NFR-04 | T-10 valid form builds `mailto:`; no request sent to a server | Auto | PASS | _(fill in)_ |
 | AC-08 | NFR-01, FR-11 | T-07 no horizontal scroll at 320/390/768/1366 px (all languages); T-08 mobile menu + Esc | Auto | PASS | _(fill in)_ |
 | AC-09 | NFR-03 | T-13 alt text, one h1, `noopener`; T-14 axe-core no serious/critical issues | Auto | PASS | _(fill in)_ |
-| AC-10 | FR-10 | T-11 all links and assets resolve | Auto | PASS | _(fill in)_ |
-| – | FR-12 | T-12 unknown URL → 404 page with link home | Auto | PASS | _(fill in)_ |
+| AC-10 | FR-10 | T-11 all links and assets resolve | Auto | PASS | PASS (Chrome) |
+| – | FR-12 | T-12 unknown URL → 404 page with link home | Auto | PASS | PASS (Chrome) |
 | – | NFR-06 | T-15 no console errors or warnings | Auto | PASS | _(fill in)_ |
 | – | NFR-08 | M-04 Chrome, Firefox, Safari/iPhone, Edge | Manual | Chromium PASS; others _(fill in)_ | _(fill in)_ |
-| – | NFR-05 | M-05 HTTPS padlock; `http://` redirects to `https://`; security headers present | Manual | – | _(fill in)_ |
+| – | NFR-05 | M-05 HTTPS padlock; `http://` redirects to `https://`; security headers present | Manual | – | PASS (redirect + headers) |
 | – | NFR-02 | M-06 user test with another person (§6.2) | Manual | _(fill in)_ | |
 
-Automated: `npm test` runs 16 checks (19 results, T-07 at 4 widths) in headless Chromium with a built-in server; `BASE_URL=https://<subdomain> npm test` runs the same checks against the live site. Latest local run: **19/19 passed**.
+Automated: `npm test` runs 16 checks (19 results, T-07 at 4 widths) in headless Chromium with a built-in server; `BASE_URL=https://ingkar-askarbekova.free.nf npm test` runs the same checks against the live site. Latest local run: **19/19 passed**.
 
 ![Test run](img/test-run.png)
 
@@ -259,11 +259,21 @@ _(Ask one person to: switch to Kazakh, find your high school, open GitHub, submi
 ## 8. Deployment and launch (T8)
 | Item | Value |
 |---|---|
-| Public URL | _(fill in)_ |
+| Public URL | https://ingkar-askarbekova.free.nf |
 | Final commit / tag | _(fill in, e.g. `v1.0`)_ |
-| Launch date | _(fill in)_ |
-| Screenshots | local: `docs/img/site-desktop-{kk,ru,en}.png`, `site-mobile-{kk,ru,en}.png`; deployed: _(attach your own from the public URL)_ |
+| Launch date | 06.12.2026 (00:40 Almaty time) |
+| Screenshots | local: `docs/img/site-desktop-{kk,ru,en}.png`, `site-mobile-{kk,ru,en}.png`; deployed: `docs/img/deployed-desktop-{kk,ru,en}.jpg` (below) |
+| HTTPS | Free subdomain covered by InfinityFree's system-wide certificate; `http://` redirects to `https://` (checked in Chrome) |
+| Deployed checks (Chrome, 06.12.2026) | All pages and assets return 200; unknown URL returns 404 page; CSP, X-Content-Type-Options, Referrer-Policy, X-Frame-Options headers present; `hreflang` absolute; language switch kk→ru→en updates text, `lang` and title |
 | Hosting limitations | InfinityFree: no outgoing mail, daily hit limits, occasional slow first load, SSL issued per subdomain |
+
+**Deployed site (kk / ru / en):**
+
+![Deployed kk](img/deployed-desktop-kk.jpg)
+
+![Deployed ru](img/deployed-desktop-ru.jpg)
+
+![Deployed en](img/deployed-desktop-en.jpg)
 
 ### Reflection (400–600 words, write in your own words)
 _Suggested points: what your first prompt asked for vs. what launched; what the AI got wrong (invented quote, wrong JUZ40 role, GPA vs. “no grades” rule, Kazakh line breaks, contrast); what you verified yourself (translations, facts, tests, deployed site); remaining limitations (mailto form, English-only SEO); next improvement (e.g. French version, real project screenshots)._

@@ -2,7 +2,7 @@
 
 A trilingual (Қазақша / Русский / English) personal portfolio built for **Software Engineering – TSIS #01** at Kazakh-British Technical University (KBTU). It is a static site: semantic HTML, one stylesheet, and plain JavaScript, with no framework or build step, so it can be uploaded straight to InfinityFree's `htdocs` folder.
 
-- **Live site:** `https://<your-subdomain>.free.nf` _(fill in after deployment)_
+- **Live site:** https://ingkar-askarbekova.free.nf
 - **Author:** Ingkar Askarbekova · **Course:** Software Engineering, KBTU · **Year:** 2026
 
 ## Features
