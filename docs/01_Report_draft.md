@@ -79,10 +79,12 @@
 | 10 | Animations (reveal, stickers, ticker) | Could | 1 |
 | 11 | Additional language (French) | Won't (this release) | – |
 
-**Supervision checkpoints:** when a student in the course group asked whether TSIS work must be sent to the teacher for approval at each checkpoint, the teacher answered that it should only be submitted by email (05.12.2026). There was therefore no separate checkpoint feedback. I used the checkpoints as my own milestones instead:
-- Checkpoint #01 – Requirements: FR/NFR, user stories and privacy classification written before coding (GPA removed because of the “no grades” rule).
-- Checkpoint #02 – Design: three visual iterations (DEF-07, DEF-08); wireframes and UML kept as the reference.
-- Checkpoint #03 – Prototype: full audit against the 8 tasks, 19/19 tests, deployment on InfinityFree.
+**Supervision checkpoints:** when a student in the course group asked whether TSIS work must be sent to the teacher for approval at each checkpoint, the teacher answered that it should only be submitted by email (05.12.2026). There was therefore no separate checkpoint feedback. I used the five checkpoints from the brief as my own milestones instead:
+- Checkpoint #01 – Requirements: scope, public/private classification, FR/NFR, user stories and backlog written before coding (GPA removed because of the “no grades” rule).
+- Checkpoint #02 – Design: sitemap, wireframes, UML, architecture and the kk/ru/en plan; three visual iterations (DEF-07, DEF-08).
+- Checkpoint #03 – Prototype: local version with the full repository structure and risk list; preview shared for review.
+- Checkpoint #04 – Quality: traceability table, 19/19 automated tests, defects DEF-01…10, agentic review (4 accepted, 1 corrected, 3 rejected).
+- Checkpoint #05 – Launch: public HTTPS URL, deployed checks, user test, release tag `v1.0` and reflection.
 
 ---
 
