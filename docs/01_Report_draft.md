@@ -79,10 +79,10 @@
 | 10 | Animations (reveal, stickers, ticker) | Could | 1 |
 | 11 | Additional language (French) | Won't (this release) | – |
 
-**Changes after supervision checkpoints:** _(fill in what the teacher said at each checkpoint and what you changed)_
-- Checkpoint #01 – Requirements: …
-- Checkpoint #02 – Design: …
-- Checkpoint #03 – Prototype: …
+**Supervision checkpoints:** when a student in the course group asked whether TSIS work must be sent to the teacher for approval at each checkpoint, the teacher answered that it should only be submitted by email (05.12.2026). There was therefore no separate checkpoint feedback. I used the checkpoints as my own milestones instead:
+- Checkpoint #01 – Requirements: FR/NFR, user stories and privacy classification written before coding (GPA removed because of the “no grades” rule).
+- Checkpoint #02 – Design: three visual iterations (DEF-07, DEF-08); wireframes and UML kept as the reference.
+- Checkpoint #03 – Prototype: full audit against the 8 tasks, 19/19 tests, deployment on InfinityFree.
 
 ---
 
@@ -92,11 +92,11 @@
 | Content | kk | ru | en | Source / owner |
 |---|---|---|---|---|
 | All section texts, buttons, form messages, page titles, meta descriptions (164 keys) | ✓ | ✓ | ✓ | Written by me with AI assistance; translations reviewed by me |
-| 4 personal photos (`photo-hero`, `photo-mountains`, `photo-park`, `photo-portrait`) | alt text ✓ | ✓ | ✓ | My own photos _(fill in who took them)_; edited only by cropping, exposure, white balance and a light colour grade (no face changes) |
+| 4 personal photos (`photo-hero`, `photo-mountains`, `photo-park`, `photo-portrait`) | alt text ✓ | ✓ | ✓ | Photos of me taken by my friend Dariga, used with her permission; edited only by cropping, exposure, white balance and a light colour grade (no face changes) |
 | Favicon “IA” | – | – | – | Drawn in SVG for this project |
 | Fonts Unbounded, Cormorant Garamond, Nunito | – | – | – | Google Fonts, SIL OFL 1.1 |
 | GitHub / LinkedIn links | – | – | – | My own public profiles |
-| Certificates | – | – | – | _(none published / fill in)_ |
+| Certificates | – | – | – | None published |
 
 ### 2.2 Personal data classification
 | Detail | Classification | Reason |
@@ -114,7 +114,7 @@
 - **Copyright:** the design is inspired by, not copied from, a café website mock-up (first version: a soda brand site; redesigned after my feedback); all code and graphics are original; fonts are OFL-licensed; licenses listed in README.
 - **False claims:** the AI's first draft invented items (e.g. a generic “quote”, placeholder achievements). I replaced them with facts from my own description or with clearly marked placeholders that the test T-02 blocks from release.
 - **Bias in generated text:** AI text tends to exaggerate (“expert”, “passionate”). I kept a modest tone and removed unverifiable superlatives. Language levels are self-assessed and labelled as such.
-- **Account security:** hosting, GitHub and email accounts use strong unique passwords and 2FA _(confirm)_; no credentials are stored in the repository or in `04_Demo.txt`.
+- **Account security:** hosting, GitHub and email accounts use strong unique passwords, and two-factor authentication is enabled on my Gmail and GitHub accounts; no credentials are stored in the repository or in `04_Demo.txt`.
 - **Contact method:** a `mailto:` form avoids storing visitor data and avoids exposing a phone number.
 
 ---
@@ -175,7 +175,7 @@ Diagrams are kept as text in the repository (Mermaid `.mmd`, plus PlantUML `.pum
 ## 5. Multilingual and accessible experience (T5)
 - 3 complete languages, 164 keys each, verified by test T-01/T-02.
 - `<meta charset="utf-8">`, `<html lang>` updated per language; Kazakh letters (ә ғ қ ң ө ұ ү і) verified in T-06 and on the deployed site _(screenshot)_.
-- Translation review notes: _(fill in: terms you changed, e.g. “ЖИ” for AI in Kazakh)_.
+- Translation review notes: I reviewed the Kazakh and Russian text myself. Changes: “ЖИ-ге” → “ЖИ-ға” (vowel harmony), full month names instead of “ҚЫР – ҚАЗ”, “Сәлем, мен — Іңкәр.” instead of a literal calque, “БЭКЕНД ҰНАЙДЫ” instead of “БЭКЕНДТІ ЖАҚСЫ КӨРЕМІН”; kept the official programme name “Есептеу жүйелері және бағдарламалық қамтамасыз ету”; Russian name kept as “Инкар Аскарбекова”.
 
 ---
 
@@ -186,33 +186,43 @@ Diagrams are kept as text in the repository (Mermaid `.mmd`, plus PlantUML `.pum
 |---|---|---|---|---|---|
 | AC-01 | FR-01 | M-01 hero (name, programme, university) visible above the fold on desktop and phone | Manual | PASS (screenshots `site-desktop-*`, `site-mobile-*`) | PASS (desktop screenshots) |
 | AC-02 | FR-02, FR-03 | T-04 language switch updates text, `lang`, title and URL | Auto | PASS | PASS (Chrome) |
-| AC-02 | FR-03, NFR-07 | T-01 all keys exist in kk/ru/en; T-02 no placeholders or empty strings | Auto | PASS | _(fill in)_ |
-| AC-03 | FR-03 | T-05 language remembered across pages and reload | Auto | PASS | _(fill in)_ |
-| AC-02 | NFR-08 | T-06 Kazakh letters render, UTF-8 | Auto | PASS | _(fill in)_ |
-| AC-04 | FR-04, FR-05 | M-02 Education shows KBTU, major, School No. 40 and 5 subjects with descriptions | Manual | PASS | _(fill in)_ |
-| AC-05 | FR-06 | M-03 each project names technologies and my role | Manual | PASS | _(fill in)_ |
-| AC-06 | FR-09 | T-09 translated validation errors (and re-translated on switch) | Auto | PASS | _(fill in)_ |
-| AC-06 | FR-09 | T-16 submit click not lost when a blur error appears (DEF-09) | Auto | PASS | _(fill in)_ |
-| AC-07 | FR-09, NFR-04 | T-10 valid form builds `mailto:`; no request sent to a server | Auto | PASS | _(fill in)_ |
-| AC-08 | NFR-01, FR-11 | T-07 no horizontal scroll at 320/390/768/1366 px (all languages); T-08 mobile menu + Esc | Auto | PASS | _(fill in)_ |
-| AC-09 | NFR-03 | T-13 alt text, one h1, `noopener`; T-14 axe-core no serious/critical issues | Auto | PASS | _(fill in)_ |
+| AC-02 | FR-03, NFR-07 | T-01 all keys exist in kk/ru/en; T-02 no placeholders or empty strings | Auto | PASS | PASS (same files as local) |
+| AC-03 | FR-03 | T-05 language remembered across pages and reload | Auto | PASS | PASS (Chrome: language kept in storage and links) |
+| AC-02 | NFR-08 | T-06 Kazakh letters render, UTF-8 | Auto | PASS | PASS (Chrome) |
+| AC-04 | FR-04, FR-05 | M-02 Education shows KBTU, major, School No. 40 and 5 subjects with descriptions | Manual | PASS | PASS (Chrome) |
+| AC-05 | FR-06 | M-03 each project names technologies and my role | Manual | PASS | PASS (Chrome) |
+| AC-06 | FR-09 | T-09 translated validation errors (and re-translated on switch) | Auto | PASS | PASS (Chrome: Kazakh error shown) |
+| AC-06 | FR-09 | T-16 submit click not lost when a blur error appears (DEF-09) | Auto | PASS | PASS (same files as local) |
+| AC-07 | FR-09, NFR-04 | T-10 valid form builds `mailto:`; no request sent to a server | Auto | PASS | PASS (iPhone Mail opened) |
+| AC-08 | NFR-01, FR-11 | T-07 no horizontal scroll at 320/390/768/1366 px (all languages); T-08 mobile menu + Esc | Auto | PASS | PASS at 1470 px (Chrome) and iPhone; other widths same files as local |
+| AC-09 | NFR-03 | T-13 alt text, one h1, `noopener`; T-14 axe-core no serious/critical issues | Auto | PASS | PASS (Chrome: 1 h1, all images have alt) |
 | AC-10 | FR-10 | T-11 all links and assets resolve | Auto | PASS | PASS (Chrome) |
 | – | FR-12 | T-12 unknown URL → 404 page with link home | Auto | PASS | PASS (Chrome) |
-| – | NFR-06 | T-15 no console errors or warnings | Auto | PASS | _(fill in)_ |
-| – | NFR-08 | M-04 Chrome, Firefox, Safari/iPhone, Edge | Manual | Chromium PASS; others _(fill in)_ | _(fill in)_ |
+| – | NFR-06 | T-15 no console errors or warnings | Auto | PASS | PASS (same files as local) |
+| – | NFR-08 | M-04 Chrome, Firefox, Safari/iPhone, Edge | Manual | Chromium PASS | Chrome (desktop) PASS; iPhone (Arc/WebKit) PASS – form opened Mail in Kazakh |
 | – | NFR-05 | M-05 HTTPS padlock; `http://` redirects to `https://`; security headers present | Manual | – | PASS (redirect + headers) |
-| – | NFR-02 | M-06 user test with another person (§6.2) | Manual | _(fill in)_ | |
+| – | NFR-02 | M-06 user test with another person (§6.2) | Manual | – | PASS (all tasks done without help) |
 
 Automated: `npm test` runs 16 checks (19 results, T-07 at 4 widths) in headless Chromium with a built-in server; `BASE_URL=https://ingkar-askarbekova.free.nf npm test` runs the same checks against the live site. Latest local run: **19/19 passed**.
 
 ![Test run](img/test-run.png)
+
+Live site on iPhone: the Kazakh contact form opens the phone's Mail app with a Kazakh subject and the visitor's message (sender address blurred for privacy):
+
+![iPhone mailto](img/deployed-mobile-mailto-kk.jpg)
 
 Evidence of translated validation (Russian):
 
 ![Form errors in Russian](img/site-form-errors-ru.png)
 
 ### 6.2 Manual user test
-_(Ask one person to: switch to Kazakh, find your high school, open GitHub, submit the form empty, then valid. Record their name/initials (with permission), what confused them, defects, and fixes.)_
+| Item | Result |
+|---|---|
+| Tester | D. (a friend, not involved in building the site), 06.12.2026, on the public URL |
+| Tasks | Switch to Kazakh, find my high school, open GitHub, submit the form empty, then with valid data |
+| Result | All tasks completed without help. Feedback: “It is cool.” No confusing steps reported. |
+| Own check on iPhone | The contact form opened the phone's Mail app with a Kazakh subject (screenshot above) |
+| Defects / fixes | None new from this test |
 
 ### 6.3 Defects found and corrected
 | ID | Defect | Found by | Fix |
@@ -275,5 +285,16 @@ _(Ask one person to: switch to Kazakh, find your high school, open GitHub, submi
 
 ![Deployed en](img/deployed-desktop-en.jpg)
 
-### Reflection (400–600 words, write in your own words)
-_Suggested points: what your first prompt asked for vs. what launched; what the AI got wrong (invented quote, wrong JUZ40 role, GPA vs. “no grades” rule, Kazakh line breaks, contrast); what you verified yourself (translations, facts, tests, deployed site); remaining limitations (mailto form, English-only SEO); next improvement (e.g. French version, real project screenshots)._
+### Reflection
+
+When I started TSIS #01, my first prompt was very broad: I pasted my whole bio, the assignment PDF and a screenshot of a website I liked, and asked the AI what it needed from me. I expected it to simply build a page. Instead, the first useful thing it did was read the assignment and point out problems in my own information: my GPA could not be published because the brief forbids grades, and my bio called me an “English Tutor” at JUZ40 while describing maths lessons. That showed me that the requirements had to come first and that I was responsible for the facts.
+
+The website that launched at https://ingkar-askarbekova.free.nf is quite different from my first idea. The structure stayed the same (about, education, skills, projects, experience, plans, contact), but the design changed three times. The first version was a bold red poster style; it was creative and had nice animations, but it felt too bright. The second, a calm sage café style, was too simple. The final version uses the Hortensia palette, arch-shaped photo frames and the animations I liked from the first version. I learned that describing a visual style in words is hard, and that showing references and giving honest feedback works better.
+
+The AI made several mistakes that I had to catch. It used the spelling “Inkar” from my informal bio instead of my official name, Ingkar / Іңкәр. Its first Kazakh text sounded machine-translated, for example “ЖИ-ге” instead of “ЖИ-ға” and shortened month names, so I reviewed the Kazakh version and asked for natural wording. It also invented placeholder achievements that I replaced with true ones. At the same time, it sometimes correctly refused my input: a review I pasted suggested the wrong programme name, and the AI kept the real one, Computer Systems and Software.
+
+I verified the work in several ways. I read all three language versions, compared every fact with my real experience, and checked that no grades, phone number or home address were published. The automated tests (19 checks with Playwright and axe-core) found real defects: Kazakh headings breaking on phones, horizontal scrolling at 320 px, colour contrast problems, and a bug where the Send button did nothing on a laptop. After deployment I checked the public site myself, including the contact form on my iPhone, and my friend tested it as a new visitor.
+
+The project still has limitations. The contact form opens the visitor's email app instead of sending messages, because free InfinityFree hosting does not allow outgoing mail. Search engines mostly see the English text, because Kazakh and Russian are switched with JavaScript. Free hosting can also be slow on the first load.
+
+The biggest lesson for me is that vibe coding is not “the AI does everything”. The AI was fast at writing code, tests and diagrams, but I had to define the requirements, protect my privacy, judge the translations and decide when something was good enough. Next, I would like to add a French version as my French improves, real screenshots of my projects, and a link to the Lost & Found repository once it is public.

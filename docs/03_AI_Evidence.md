@@ -2,7 +2,7 @@
 
 **Student:** Ingkar Askarbekova · **Course:** Software Engineering – TSIS #01
 **AI tool:** Claude (Claude Code by Anthropic), used through a claude.ai project with a workspace that can edit files, run tests and take browser screenshots.
-**Dates:** 04.12.2026 – _(fill in last date)_
+**Dates:** 04.12.2026 – 06.12.2026
 
 All prompts below are copied exactly from my messages in the project chat. The responses are the assistant's complete replies to me. Between a prompt and its reply the assistant also edited files and ran tools (tests, screenshots); those actions are summarised under "What the AI did".
 
@@ -210,6 +210,12 @@ _Attached: the TSIS #01 assignment PDF and a screenshot of a website design for 
 
 ---
 
+**Screenshot of my prompt in the claude.ai project chat** (times on screenshots are Almaty time, UTC+5; the full prompt text is above):
+
+![Exchange 1 prompt](img/prompt-ex1.jpg)
+
+---
+
 ## Exchange 2 – Implementation (personal facts)
 
 **My prompt (09:32):**
@@ -227,6 +233,14 @@ _Attached: a 2GIS screenshot of my school (Secondary School No. 40, Boraldai)._
 **Follow-up prompt (09:35):** `www.linkedin.com/in/ingkar-askarbekova-b86794360  https://github.com/iriask-A`
 
 **My evaluation:** The AI correctly left out the school's street address (privacy rule). It could not open my browser, so I had to paste links. I checked that both links open my real profiles.
+
+---
+
+**Screenshots of my prompts** (contact email and the school's street address blurred for privacy):
+
+![Exchange 2 prompt](img/prompt-ex2.jpg)
+
+![Exchange 2 follow-up](img/prompt-ex2b.jpg)
 
 ---
 
@@ -270,6 +284,12 @@ _Attached: a 2GIS screenshot of my school (Secondary School No. 40, Boraldai)._
 
 ---
 
+**Screenshot of my prompt and the assistant's reply in the chat:**
+
+![Exchange 4 prompt](img/prompt-ex4.jpg)
+
+---
+
 ## Exchange 5 – Design iteration
 
 **My prompt (10:36):**
@@ -289,6 +309,12 @@ _Attached: a screenshot of a café website (sage green, cream, terracotta button
 > The tests still pass 17 of 18, and nothing overflows from phone to desktop. The zips are rebuilt as well.
 
 **My evaluation:** Technically correct (tests still passed after a full restyle), but the result was too plain for me, so I rejected the direction in the next prompt. The design was inspired by, not copied from, the reference.
+
+---
+
+**Screenshot of my prompt with the reference image:**
+
+![Exchange 5 prompt](img/prompt-ex5.jpg)
 
 ---
 
@@ -332,7 +358,7 @@ _Attached: a colour palette (Hortensia), two portfolio inspirations and 8 of my 
 
 **What the AI did:** audited all 8 tasks; replaced the placeholder achievements with true items; added `.htaccess` (HTTPS redirect + security headers); found and fixed a real form bug (DEF-09) with a new test; rendered the UML diagrams and wireframes; wrote the agentic review; updated the report; tagged `v1.0`.
 
-**My evaluation:** _(fill in: what you checked yourself, e.g. you opened the preview, tried the form, read the report)_
+**My evaluation:** I opened the preview and later the live site, tried the contact form on my iPhone, checked that my email and the school's street address are not exposed where they should not be, and read the report. The AI also deployed the site with me in my own Chrome: it created the hosting account and GitHub repository, but I had to do the human check, the file upload and the confirmations myself.
 
 ---
 
